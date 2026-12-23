@@ -1,0 +1,12 @@
+{
+  "name": "chrome-desktop-file",
+  "engine": "159.0.8154.113",
+  "source": "EarthOnline.html",
+  "checks": [
+    "Starter life, 3072 residents, unobscured CTA and horizontal fit",
+    "Plan steppers, hard time cap and persisted adjustment",
+    "Month settlement, suspended choice survives reload, delayed consequence created"
+  ],
+  "errors": [],
+  "passed": true
+}

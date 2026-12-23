@@ -1,0 +1,43 @@
+✔ each world contains a full, heterogeneous, seed-reproducible workforce (45.570637ms)
+✔ consumption and capacity change clearing prices and hiring in opposite directions (297.8773ms)
+✔ a liquidity change in the population affects prices, housing and turnover even with identical seeds (775.542103ms)
+✔ house bids and stock orders move their own market with the same pre-trade state (71.676562ms)
+✔ bubble requires overvaluation and a selling cascade, not the calendar (23.681145ms)
+✔ each regional market has positive real production and 12-month inflation measured from the same base (4440.11944ms)
+✔ a player workshop hires from the same workforce, pays a wage bill and releases its crew (266.634545ms)
+✔ draw is reproducible, weighted and covers every country, family and gene (75.642872ms)
+✔ the playable intro is a genuine 216-month world with a childhood history (50.879959ms)
+✔ life can progress from infancy, through 6, 12, 16 and 18 years, under a legal budget (2978.256548ms)
+✔ invalid hours, NaN, out-of-range sectors and negative trades never corrupt the wallet (20.550684ms)
+✔ manual fast-forward stops at encounters and linked choices return on time (366.23239ms)
+✔ genetic status stays hidden until a clinic visit, which has a monthly cooldown (75.142242ms)
+✔ higher work hours boost current pay but produce persistent fatigue and reduce health (281.619772ms)
+✔ event cash and skills apply once, unaffordable choices leave other options open (2.8334ms)
+✔ a university diploma needs both time and credits. Certifications cannot be repeated (48.397706ms)
+✔ referrals improve hiring and promotions obey skill and tenure gates (9.424627ms)
+✔ both hidden careers can be unlocked and completed using normal promotion checks (350.826272ms)
+✔ social actions change the chosen resident, are limited, and a partner shares rent (57.231422ms)
+✔ contact capacity preserves strong bonds and prevents duplicate residents (17.098577ms)
+✔ financial roundtrip pays entry and exit fees, and no negative holdings remain (6.837815ms)
+✔ loans never create net worth, and principal payments and mortgage amortization reconcile (18.064382ms)
+✔ business funding, demand-sensitive operations, expansion and eventual liquidation (134.7116ms)
+✔ JSON export is deterministic after an unresolved event, including all residents and timers (2705.824997ms)
+✔ all endings are reachable with their winning or failure state, and awarded only once (192.364357ms)
+✔ successive first completions unlock five distinct persistent perks (43.000743ms)
+✔ AI policies finish on their own, including deferred choices and asset liquidation (18831.506557ms)
+✔ entrepreneurs can set employment policy and keep real payroll in sync with NPCs (592.158833ms)
+✔ a friend can connect the player to a specific resident in their field (109.900601ms)
+✔ a saved branch cannot claim a second permanent trait (9.009029ms)
+✔ portable backup preserves manual slots, archived lives and their random streams (1831.01037ms)
+✔ save validation rejects malformed live state and handles a full century of valid snapshots (11306.053961ms)
+✔ a deferred order uses the actual sector shortage on delivery, not the initial one (3.305318ms)
+✔ a decision about a real fund sells the shares and moves its order book exactly once (15.063761ms)
+✔ every story card has a free route at zero cash, including all six delivery branches (83.688241ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 46321.48084

@@ -1,0 +1,10 @@
+allowBuilds:
+  esbuild: true
+  '@ffmpeg-installer/darwin-x64': true
+  '@ffprobe-installer/darwin-x64': true
+  '@ffmpeg-installer/darwin-arm64': true
+  '@ffprobe-installer/darwin-arm64': true
+  '@ffmpeg-installer/linux-x64': true
+  '@ffprobe-installer/linux-x64': true
+overrides:
+  rollup: npm:@rollup/wasm-node@4.57.1

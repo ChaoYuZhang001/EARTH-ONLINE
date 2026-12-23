@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "node": "v24.24.0",
+  "commands": [
+    "pnpm install --offline --frozen-lockfile",
+    "pnpm build",
+    "pnpm test"
+  ],
+  "identical": {
+    "EarthOnline.html": "e59b81a4b544774e9b257d5dc623a779ea1b4c2533f9b5f3e5dad8e004da1da2",
+    "dist/assets/index-80oPRwf5.js": "0b9470e79451b99ce73af3354bfa86cd257d257d8adc984f19110a0444f3c0bb",
+    "dist/assets/index-BgF1Wy5m.css": "11867de789c504f35a4dd0656c5a401af469d15e7cae0c2078810895c7b6aa88",
+    "dist/assets/press-start-2p-latin-400-normal-KLytu4cr.woff": "5639ed14ba3e96401f71dcf399e6e64bbcfa4110250d61ba6a9fcb969c9cc74f",
+    "dist/assets/press-start-2p-latin-400-normal-_wFEWmAB.woff2": "afec86997fdaf54af1f59358fa2c1e2a0f1d04146edad18e5cd141d0384a7548",
+    "dist/assets/space-grotesk-latin-ext-wght-normal-D9tNdqV9.woff2": "952dddb45d2f96f71cbf3b7f510b24379afc3c89ea02fcf89d377b45d62c0166",
+    "dist/assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d",
+    "dist/assets/space-grotesk-vietnamese-wght-normal-D0rl6rjA.woff2": "8895e3d49825128bfa5238e4c96e9b432d7a3dadbe5c17c6081267398305dc71",
+    "dist/assets/worker-Dk2Rqope.js": "9e17596dee8b50cd2f6364f6187f72a8d35ee54570b5a36f12a3ebd9676387c1",
+    "dist/earth.svg": "d6b255d58628dd170e6ef70e14d7ea3ab9873106f8d4a6f7ff31587a8701e06b",
+    "dist/icon-180.png": "fb1782c85ea5754fbd10fe53f1fce95a651bc1a2233f42eadf1dafdb0595123a",
+    "dist/icon-192.png": "28621737d0cecfb89207fcb63f6d9c3b233fd7d15d18abf097daa286b8ffe7db",
+    "dist/icon-512.png": "efa53ed18a657a620fb980c916862f110e218bd2dcdbc4e89d60ad8e05122ae6",
+    "dist/index.html": "75e2a0b2730bfe14a39ea29f20947c471772da8e50ffc6006789cd7f2fcb0623",
+    "dist/manifest.webmanifest": "43ef6a1601d24902c69248171a8497b811675f8adcde8e3041fe2846cae10c8c",
+    "dist/sw.js": "58c6f3486bd913f07e295b94999fcc7798288e89b3be9d95c8b937be44924224"
+  }
+}

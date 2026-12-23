@@ -1,0 +1,127 @@
+{
+  "passed": true,
+  "files": {
+    "Start.html": "f21addca1bc81a63ba21204a41843d5d5c92c668ba0d946356501279e8805fd6",
+    "showcase.mp4": "6136757315dd3565568d718a4c6b6675afed86e848cfc56ed51a14d45a916523",
+    "docs/cover.jpg": "14c47836cc79a8a63f9d3ed6f077e11e1a71cb665f0665a8dba03bbf21d12c23"
+  },
+  "checks": [
+    {
+      "name": "chromium",
+      "version": "159.0.8154.113",
+      "initial": {
+        "w": 1920,
+        "h": 1080,
+        "duration": 80,
+        "position": 0.199084,
+        "active": true,
+        "sound": true
+      },
+      "resolutions": [
+        [
+          1440,
+          900
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          1920,
+          1080
+        ]
+      ],
+      "visited": [
+        {
+          "t": 18,
+          "time": 18.239489
+        },
+        {
+          "t": 45.2,
+          "time": 45.211284
+        },
+        {
+          "t": 62,
+          "time": 62.23923
+        },
+        {
+          "t": 68,
+          "time": 68.141454
+        },
+        {
+          "t": 76,
+          "time": 76.016201
+        }
+      ],
+      "links": 8,
+      "journey": [
+        "lab",
+        "game",
+        "first decision"
+      ]
+    },
+    {
+      "name": "webkit",
+      "version": "26.5",
+      "initial": {
+        "w": 1920,
+        "h": 1080,
+        "duration": 80,
+        "position": 0.14169825600038166,
+        "active": true,
+        "sound": true
+      },
+      "resolutions": [
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          568
+        ],
+        [
+          430,
+          932
+        ],
+        [
+          844,
+          390
+        ]
+      ],
+      "visited": [
+        {
+          "t": 18,
+          "time": 18.247875296000274
+        },
+        {
+          "t": 45.2,
+          "time": 45.225309194999866
+        },
+        {
+          "t": 62,
+          "time": 62.22
+        },
+        {
+          "t": 68,
+          "time": 68.02055442799974
+        },
+        {
+          "t": 76,
+          "time": 76.01567492000322
+        }
+      ],
+      "links": 8,
+      "journey": [
+        "lab",
+        "game",
+        "first decision"
+      ]
+    }
+  ],
+  "errors": []
+}

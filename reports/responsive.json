@@ -1,0 +1,302 @@
+{
+  "engine": "159.0.8154.113",
+  "runs": [
+    {
+      "width": 320,
+      "height": 568,
+      "touch": true,
+      "pageWidth": 320,
+      "overflow": [],
+      "cta": {
+        "visible": false,
+        "top": 661,
+        "bottom": 705
+      },
+      "hidden": [
+        ".advance",
+        ".rush",
+        ".activity:nth-child(3) .stepper button:last-child",
+        ".activity:nth-child(4) .stepper button:last-child",
+        ".activity:nth-child(5) .stepper button:last-child",
+        ".activity:nth-child(6) .stepper button:last-child"
+      ],
+      "unreachable": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "touch": true,
+      "pageWidth": 360,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 659,
+        "bottom": 703
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "touch": true,
+      "pageWidth": 375,
+      "overflow": [],
+      "cta": {
+        "visible": false,
+        "top": 659,
+        "bottom": 703
+      },
+      "hidden": [
+        ".advance",
+        ".rush"
+      ],
+      "unreachable": []
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "touch": true,
+      "pageWidth": 393,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 714,
+        "bottom": 758
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "touch": true,
+      "pageWidth": 412,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 723,
+        "bottom": 767
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 428,
+      "height": 926,
+      "touch": true,
+      "pageWidth": 428,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 730,
+        "bottom": 774
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "touch": true,
+      "pageWidth": 768,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 768,
+        "bottom": 816
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "touch": true,
+      "pageWidth": 820,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 769,
+        "bottom": 817
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "pageWidth": 844,
+      "overflow": [],
+      "cta": {
+        "visible": false,
+        "top": 736,
+        "bottom": 784
+      },
+      "hidden": [
+        ".advance",
+        ".rush",
+        ".character-head",
+        ".clinic",
+        ".activity:nth-child(1) .stepper button:last-child",
+        ".activity:nth-child(2) .stepper button:last-child",
+        ".activity:nth-child(3) .stepper button:last-child",
+        ".activity:nth-child(4) .stepper button:last-child",
+        ".activity:nth-child(5) .stepper button:last-child",
+        ".activity:nth-child(6) .stepper button:last-child"
+      ],
+      "unreachable": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "pageWidth": 390,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 713,
+        "bottom": 757
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "touch": false,
+      "pageWidth": 1024,
+      "overflow": [],
+      "cta": {
+        "visible": false,
+        "top": 745,
+        "bottom": 793
+      },
+      "hidden": [
+        ".advance",
+        ".rush"
+      ],
+      "unreachable": []
+    },
+    {
+      "width": 1100,
+      "height": 720,
+      "touch": false,
+      "pageWidth": 1100,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 656,
+        "bottom": 699
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 1152,
+      "height": 768,
+      "touch": false,
+      "pageWidth": 1152,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 672,
+        "bottom": 715
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": false,
+      "pageWidth": 1280,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 654,
+        "bottom": 697
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "touch": false,
+      "pageWidth": 1280,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 687,
+        "bottom": 730
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "touch": false,
+      "pageWidth": 1366,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 672,
+        "bottom": 715
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 1440,
+      "height": 810,
+      "touch": false,
+      "pageWidth": 1440,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 692,
+        "bottom": 735
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 1536,
+      "height": 864,
+      "touch": false,
+      "pageWidth": 1536,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 751,
+        "bottom": 799
+      },
+      "hidden": [],
+      "unreachable": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "touch": false,
+      "pageWidth": 1920,
+      "overflow": [],
+      "cta": {
+        "visible": true,
+        "top": 912,
+        "bottom": 960
+      },
+      "hidden": [],
+      "unreachable": []
+    }
+  ],
+  "gestures": [
+    "Both birth carousel directions",
+    "Left swipe commits A, two real months later right swipe commits B",
+    "Touch-only business setup, high wage policy, recruitment, payroll"
+  ],
+  "errors": [],
+  "passed": true
+}

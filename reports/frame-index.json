@@ -1,0 +1,16 @@
+{
+  "source": "showcase.mp4",
+  "sha256": "6136757315dd3565568d718a4c6b6675afed86e848cfc56ed51a14d45a916523",
+  "images": {
+    "reports/frames/sheet-1.jpg": "f9c6feb855e78d5dd537399f4a90da0d009d4858ae87479027ce4b50be237f84",
+    "reports/frames/sheet-2.jpg": "6b63f011d000b4e00d3498c979e5c4b8aaaab5c139af5755c067f058de348a8e",
+    "reports/frames/sheet-3.jpg": "470e704663a0134d73411fa6a8911140e9b674de5c0c94a850733b3ea187ab13",
+    "reports/frames/sheet-4.jpg": "6fd74297b487bb7f5c9dfee4229fe0db63a2da1e46c4261b9002584d6acea574",
+    "reports/frames/at-1.7.jpg": "3d51d6e573ee30be84917c74039e4be5d78dd37974f1f5a1bd87a264d236a83d",
+    "reports/frames/at-33.18.jpg": "5387035e449f62db9c8c016f18845ae6aed8e042764ea1f38f3843fe01ea67b3",
+    "reports/frames/at-53.75.jpg": "dbe815ea01222c5324769e259f8bb41a0d063b2baa225f5ddc940a4774963cd1",
+    "reports/frames/at-72.28.jpg": "28cd12cc48359957fd72d82b51926c51473a9dedecdf5b082bee10c1a25d1b30",
+    "reports/frames/at-74.72.jpg": "c693e9c2b48fb312c8d18e25536e6cb9daad0d7975c61d0b7cf23cea5eccf9bb",
+    "reports/frames/at-78.65.jpg": "15d6e0a83a7792a5ae57d9c11e77e2f00c15f0a8b30cd9126e6eda79b9b97326"
+  }
+}

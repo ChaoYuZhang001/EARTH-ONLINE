@@ -1,0 +1,98 @@
+{
+  "source": "http://127.0.0.1:65167/",
+  "engine": "159.0.8154.113",
+  "assets": [
+    {
+      "name": "",
+      "bytes": 834,
+      "hash": "75e2a0b2730bfe14a39ea29f20947c471772da8e50ffc6006789cd7f2fcb0623",
+      "mime": "text/html; charset=UTF-8"
+    },
+    {
+      "name": "earth.svg",
+      "bytes": 522,
+      "hash": "d6b255d58628dd170e6ef70e14d7ea3ab9873106f8d4a6f7ff31587a8701e06b",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "icon-180.png",
+      "bytes": 24978,
+      "hash": "fb1782c85ea5754fbd10fe53f1fce95a651bc1a2233f42eadf1dafdb0595123a",
+      "mime": "image/png"
+    },
+    {
+      "name": "icon-192.png",
+      "bytes": 29423,
+      "hash": "28621737d0cecfb89207fcb63f6d9c3b233fd7d15d18abf097daa286b8ffe7db",
+      "mime": "image/png"
+    },
+    {
+      "name": "icon-512.png",
+      "bytes": 182901,
+      "hash": "efa53ed18a657a620fb980c916862f110e218bd2dcdbc4e89d60ad8e05122ae6",
+      "mime": "image/png"
+    },
+    {
+      "name": "index.html",
+      "bytes": 834,
+      "hash": "75e2a0b2730bfe14a39ea29f20947c471772da8e50ffc6006789cd7f2fcb0623",
+      "mime": "text/html; charset=UTF-8"
+    },
+    {
+      "name": "manifest.webmanifest",
+      "bytes": 551,
+      "hash": "43ef6a1601d24902c69248171a8497b811675f8adcde8e3041fe2846cae10c8c",
+      "mime": "application/manifest+json"
+    },
+    {
+      "name": "assets/index-80oPRwf5.js",
+      "bytes": 370116,
+      "hash": "0b9470e79451b99ce73af3354bfa86cd257d257d8adc984f19110a0444f3c0bb",
+      "mime": "text/javascript; charset=UTF-8"
+    },
+    {
+      "name": "assets/index-BgF1Wy5m.css",
+      "bytes": 68421,
+      "hash": "11867de789c504f35a4dd0656c5a401af469d15e7cae0c2078810895c7b6aa88",
+      "mime": "text/css; charset=UTF-8"
+    },
+    {
+      "name": "assets/press-start-2p-latin-400-normal-KLytu4cr.woff",
+      "bytes": 6328,
+      "hash": "5639ed14ba3e96401f71dcf399e6e64bbcfa4110250d61ba6a9fcb969c9cc74f",
+      "mime": "font/woff"
+    },
+    {
+      "name": "assets/press-start-2p-latin-400-normal-_wFEWmAB.woff2",
+      "bytes": 12512,
+      "hash": "afec86997fdaf54af1f59358fa2c1e2a0f1d04146edad18e5cd141d0384a7548",
+      "mime": "font/woff2"
+    },
+    {
+      "name": "assets/space-grotesk-latin-ext-wght-normal-D9tNdqV9.woff2",
+      "bytes": 18940,
+      "hash": "952dddb45d2f96f71cbf3b7f510b24379afc3c89ea02fcf89d377b45d62c0166",
+      "mime": "font/woff2"
+    },
+    {
+      "name": "assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2",
+      "bytes": 22288,
+      "hash": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d",
+      "mime": "font/woff2"
+    },
+    {
+      "name": "assets/space-grotesk-vietnamese-wght-normal-D0rl6rjA.woff2",
+      "bytes": 6712,
+      "hash": "8895e3d49825128bfa5238e4c96e9b432d7a3dadbe5c17c6081267398305dc71",
+      "mime": "font/woff2"
+    },
+    {
+      "name": "assets/worker-Dk2Rqope.js",
+      "bytes": 84026,
+      "hash": "9e17596dee8b50cd2f6364f6187f72a8d35ee54570b5a36f12a3ebd9676387c1",
+      "mime": "text/javascript; charset=UTF-8"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

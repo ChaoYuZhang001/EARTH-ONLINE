@@ -1,0 +1,659 @@
+{
+  "file": "showcase.mp4",
+  "bytes": 40913160,
+  "sha256": "6136757315dd3565568d718a4c6b6675afed86e848cfc56ed51a14d45a916523",
+  "streamable": true,
+  "sourceBrowser": "159.0.8154.113",
+  "rawFrames": 5280,
+  "sourceClips": [
+    {
+      "name": "opening",
+      "start": 0,
+      "end": 18,
+      "width": 1920,
+      "height": 1080,
+      "frames": 1080,
+      "sha256": "107bbc0585888579370ab18766fad8089c02831e7c06efd999d00849cbbeff98"
+    },
+    {
+      "name": "career",
+      "start": 18,
+      "end": 29,
+      "width": 1920,
+      "height": 1080,
+      "frames": 660,
+      "sha256": "8c9863dd43272fdaebf658cb921c24be0a882be42ca6caac1f1274a34e7eb4e9"
+    },
+    {
+      "name": "markets",
+      "start": 29,
+      "end": 39,
+      "width": 1920,
+      "height": 1080,
+      "frames": 600,
+      "sha256": "a2723fd68e78b81b3258902c29791286a5a79602c576f415cbba63c31895232b"
+    },
+    {
+      "name": "studio",
+      "start": 39,
+      "end": 46,
+      "width": 1920,
+      "height": 1080,
+      "frames": 420,
+      "sha256": "70258fbbf6f264442752673ec9b3f1297fe783b1e2a3991c4b348c525407f745"
+    },
+    {
+      "name": "future",
+      "start": 46,
+      "end": 56,
+      "width": 1920,
+      "height": 1080,
+      "frames": 600,
+      "sha256": "969b5b83dfa538a8cfb72acee8c8789f37791b938b1eb421c74817eae7362e4a"
+    },
+    {
+      "name": "memories",
+      "start": 56,
+      "end": 62,
+      "width": 1920,
+      "height": 1080,
+      "frames": 360,
+      "sha256": "8b7ac893fa17f5880abed338d54931baf46fa2ddbf154c75e5d19b1e444fed1f"
+    },
+    {
+      "name": "rebirth",
+      "start": 62,
+      "end": 68,
+      "width": 1920,
+      "height": 1080,
+      "frames": 360,
+      "sha256": "45af7c5a120eef5f1421d9867c57bd01bf0cda5b94ee00740b2b2b1b3c905296"
+    },
+    {
+      "name": "desktop",
+      "start": 68,
+      "end": 76,
+      "width": 1920,
+      "height": 1080,
+      "frames": 480,
+      "sha256": "2b2dc1fa3b4af4f5f7759adb8f6b21e3ca6e4ed8e6eb7685f751efae8d683188"
+    },
+    {
+      "name": "closing",
+      "start": 76,
+      "end": 80,
+      "width": 1920,
+      "height": 1080,
+      "frames": 240,
+      "sha256": "13ccf2d018f8b01251d5e147ae81ac74e1b354c253027a98fd24dd823c6e4c73"
+    },
+    {
+      "name": "phone",
+      "start": 68,
+      "end": 76,
+      "width": 780,
+      "height": 1688,
+      "frames": 480,
+      "sha256": "afc544ca7d3a8626c5563a73a1f13a41a6b67b2a0e129d10914dbb519b3d0145"
+    }
+  ],
+  "pcInteractions": 51,
+  "phoneInteractions": 4,
+  "gameCues": 59,
+  "transitionBeats": 15,
+  "titleCards": 15,
+  "result": {
+    "at": 3152,
+    "t": 52.533,
+    "type": "result",
+    "flights": 72,
+    "age": "林远 · 90 岁 2 个月",
+    "title": "大器晚成",
+    "score": "970"
+  },
+  "errors": [],
+  "video": {
+    "codec": "h264",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": "60/1",
+    "frames": 4800,
+    "duration": 80,
+    "decodedFrames": 4800,
+    "maxTimestampErrorMs": 0.0003333333467026023,
+    "black": [],
+    "stalled": [],
+    "longestExactDuplicateRun": 3,
+    "duplicateRunAt": 28.066666666666666
+  },
+  "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "start": 0,
+    "duration": 80,
+    "integratedLUFS": -18.42,
+    "truePeakDb": -1.58,
+    "silence": [],
+    "correlation": [
+      {
+        "atSeconds": 3.5,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999607
+      },
+      {
+        "atSeconds": 8.1,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999407
+      },
+      {
+        "atSeconds": 18,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.991261
+      },
+      {
+        "atSeconds": 25.36,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.99949
+      },
+      {
+        "atSeconds": 37.63,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.99732
+      },
+      {
+        "atSeconds": 43.94,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999468
+      },
+      {
+        "atSeconds": 50.13,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999008
+      },
+      {
+        "atSeconds": 56,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.992386
+      },
+      {
+        "atSeconds": 63.78,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.997404
+      },
+      {
+        "atSeconds": 69.75,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999747
+      },
+      {
+        "atSeconds": 72.42,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.99668
+      },
+      {
+        "atSeconds": 76.08,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.995495
+      }
+    ],
+    "everyCue": [
+      {
+        "frame": 210,
+        "atSeconds": 3.5,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999607
+      },
+      {
+        "frame": 240,
+        "atSeconds": 4,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.989825
+      },
+      {
+        "frame": 336,
+        "atSeconds": 5.6,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999083
+      },
+      {
+        "frame": 387,
+        "atSeconds": 6.45,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.993115
+      },
+      {
+        "frame": 480,
+        "atSeconds": 8,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.992989
+      },
+      {
+        "frame": 486,
+        "atSeconds": 8.1,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999407
+      },
+      {
+        "frame": 663,
+        "atSeconds": 11.05,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999848
+      },
+      {
+        "frame": 747,
+        "atSeconds": 12.45,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999632
+      },
+      {
+        "frame": 828,
+        "atSeconds": 13.8,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.997382
+      },
+      {
+        "frame": 840,
+        "atSeconds": 14,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.99584
+      },
+      {
+        "frame": 996,
+        "atSeconds": 16.6,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999545
+      },
+      {
+        "frame": 1080,
+        "atSeconds": 18,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.991261
+      },
+      {
+        "frame": 1143,
+        "atSeconds": 19.05,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999668
+      },
+      {
+        "frame": 1186,
+        "atSeconds": 19.766666666666666,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.998054
+      },
+      {
+        "frame": 1221,
+        "atSeconds": 20.35,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999663
+      },
+      {
+        "frame": 1314,
+        "atSeconds": 21.9,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.989697
+      },
+      {
+        "frame": 1320,
+        "atSeconds": 22,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.992191
+      },
+      {
+        "frame": 1389,
+        "atSeconds": 23.15,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.997407
+      },
+      {
+        "frame": 1467,
+        "atSeconds": 24.45,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.992052
+      },
+      {
+        "frame": 1522,
+        "atSeconds": 25.366666666666667,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.99949
+      },
+      {
+        "frame": 1582,
+        "atSeconds": 26.366666666666667,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999369
+      },
+      {
+        "frame": 1651,
+        "atSeconds": 27.516666666666666,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.987193
+      },
+      {
+        "frame": 1740,
+        "atSeconds": 29,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.988571
+      },
+      {
+        "frame": 1833,
+        "atSeconds": 30.55,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.998973
+      },
+      {
+        "frame": 1881,
+        "atSeconds": 31.35,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.998892
+      },
+      {
+        "frame": 2040,
+        "atSeconds": 34,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.994684
+      },
+      {
+        "frame": 2068,
+        "atSeconds": 34.46666666666667,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.990927
+      },
+      {
+        "frame": 2182,
+        "atSeconds": 36.36666666666667,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999742
+      },
+      {
+        "frame": 2258,
+        "atSeconds": 37.63333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.99732
+      },
+      {
+        "frame": 2340,
+        "atSeconds": 39,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.992725
+      },
+      {
+        "frame": 2378,
+        "atSeconds": 39.63333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.997143
+      },
+      {
+        "frame": 2474,
+        "atSeconds": 41.233333333333334,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.993677
+      },
+      {
+        "frame": 2545,
+        "atSeconds": 42.416666666666664,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.9945
+      },
+      {
+        "frame": 2589,
+        "atSeconds": 43.15,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.997342
+      },
+      {
+        "frame": 2636,
+        "atSeconds": 43.93333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999468
+      },
+      {
+        "frame": 2681,
+        "atSeconds": 44.68333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999583
+      },
+      {
+        "frame": 2708,
+        "atSeconds": 45.13333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999446
+      },
+      {
+        "frame": 2760,
+        "atSeconds": 46,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.991123
+      },
+      {
+        "frame": 2786,
+        "atSeconds": 46.43333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.995284
+      },
+      {
+        "frame": 2820,
+        "atSeconds": 47,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999715
+      },
+      {
+        "frame": 2861,
+        "atSeconds": 47.68333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.997409
+      },
+      {
+        "frame": 2917,
+        "atSeconds": 48.61666666666667,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.998981
+      },
+      {
+        "frame": 3000,
+        "atSeconds": 50,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.994866
+      },
+      {
+        "frame": 3008,
+        "atSeconds": 50.13333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999008
+      },
+      {
+        "frame": 3151,
+        "atSeconds": 52.516666666666666,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.992449
+      },
+      {
+        "frame": 3180,
+        "atSeconds": 53,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.985192
+      },
+      {
+        "frame": 3360,
+        "atSeconds": 56,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.992386
+      },
+      {
+        "frame": 3407,
+        "atSeconds": 56.78333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.995692
+      },
+      {
+        "frame": 3442,
+        "atSeconds": 57.36666666666667,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999677
+      },
+      {
+        "frame": 3720,
+        "atSeconds": 62,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.990949
+      },
+      {
+        "frame": 3827,
+        "atSeconds": 63.78333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.997404
+      },
+      {
+        "frame": 3929,
+        "atSeconds": 65.48333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.987219
+      },
+      {
+        "frame": 4022,
+        "atSeconds": 67.03333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999661
+      },
+      {
+        "frame": 4080,
+        "atSeconds": 68,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.980551
+      },
+      {
+        "frame": 4169,
+        "atSeconds": 69.48333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999758
+      },
+      {
+        "frame": 4185,
+        "atSeconds": 69.75,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999747
+      },
+      {
+        "frame": 4328,
+        "atSeconds": 72.13333333333334,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.999243
+      },
+      {
+        "frame": 4344,
+        "atSeconds": 72.4,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.997501
+      },
+      {
+        "frame": 4419,
+        "atSeconds": 73.65,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.996618
+      },
+      {
+        "frame": 4425,
+        "atSeconds": 73.75,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.997426
+      },
+      {
+        "frame": 4525,
+        "atSeconds": 75.41666666666667,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.992579
+      },
+      {
+        "frame": 4560,
+        "atSeconds": 76,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.977972
+      },
+      {
+        "frame": 4565,
+        "atSeconds": 76.08333333333333,
+        "lagSamples": 0,
+        "lagMs": 0,
+        "correlation": 0.995495
+      }
+    ]
+  },
+  "passed": true
+}

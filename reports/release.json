@@ -1,0 +1,100 @@
+{
+  "version": "1.0.0",
+  "partial": false,
+  "passed": true,
+  "stress": {
+    "games": 500,
+    "citySize": 3072,
+    "marketMonths": 463095,
+    "observedAt30": 500,
+    "events": 58715,
+    "agentMonths": 1422627840,
+    "cpi30Base100": [
+      160.87245259151132,
+      227.39528288025932
+    ],
+    "annualInflationPercent": [
+      -1.9895608640214446,
+      6.734061526485413
+    ],
+    "bubbleCrashes30": 2695
+  },
+  "tests": {
+    "unit": 35,
+    "verifiedEndings": 10,
+    "pairedExperiments": 160,
+    "cleanBuildOutputs": 16,
+    "replayedStory": {
+      "policy": "business",
+      "months": 862,
+      "ageMonths": 1082,
+      "ending": "大器晚成",
+      "score": 970,
+      "history": 340,
+      "milestones": 522,
+      "identical": true
+    },
+    "mixed": {
+      "lives": 48,
+      "manual": 35229,
+      "delegated": 16726,
+      "reloads": 603
+    }
+  },
+  "browser": {
+    "chrome-desktop-full": {
+      "version": "159.0.8154.113",
+      "checks": 16
+    },
+    "webkit-mobile-full": {
+      "version": "26.5",
+      "checks": 15
+    },
+    "chrome-desktop-file": {
+      "version": "159.0.8154.113",
+      "checks": 3
+    },
+    "webkit-mobile-file": {
+      "version": "26.5",
+      "checks": 3
+    },
+    "viewportCount": 19,
+    "offlineFiles": 15,
+    "recovery": 4,
+    "lab": 9
+  },
+  "localReferences": 67,
+  "video": {
+    "frames": 4800,
+    "duration": 80,
+    "codec": "h264",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "sampleRate": 48000,
+    "sha256": "6136757315dd3565568d718a4c6b6675afed86e848cfc56ed51a14d45a916523"
+  },
+  "digest": {
+    "EarthOnline.html": "e59b81a4b544774e9b257d5dc623a779ea1b4c2533f9b5f3e5dad8e004da1da2",
+    "reports/validation.html": "3862cf804c36374eb8e055e461fbb62d3b3b0310181e7c9f401b2bde18996a6d",
+    "reports/stress-500.json": "e22fa73cddf5da09bf89fdac008ca690b521fec86acf6db59f5c084383f39890",
+    "dist/index.html": "75e2a0b2730bfe14a39ea29f20947c471772da8e50ffc6006789cd7f2fcb0623",
+    "dist/sw.js": "58c6f3486bd913f07e295b94999fcc7798288e89b3be9d95c8b937be44924224",
+    "dist/assets/index-80oPRwf5.js": "0b9470e79451b99ce73af3354bfa86cd257d257d8adc984f19110a0444f3c0bb",
+    "dist/assets/index-BgF1Wy5m.css": "11867de789c504f35a4dd0656c5a401af469d15e7cae0c2078810895c7b6aa88",
+    "dist/assets/press-start-2p-latin-400-normal-KLytu4cr.woff": "5639ed14ba3e96401f71dcf399e6e64bbcfa4110250d61ba6a9fcb969c9cc74f",
+    "dist/assets/press-start-2p-latin-400-normal-_wFEWmAB.woff2": "afec86997fdaf54af1f59358fa2c1e2a0f1d04146edad18e5cd141d0384a7548",
+    "dist/assets/space-grotesk-latin-ext-wght-normal-D9tNdqV9.woff2": "952dddb45d2f96f71cbf3b7f510b24379afc3c89ea02fcf89d377b45d62c0166",
+    "dist/assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d",
+    "dist/assets/space-grotesk-vietnamese-wght-normal-D0rl6rjA.woff2": "8895e3d49825128bfa5238e4c96e9b432d7a3dadbe5c17c6081267398305dc71",
+    "dist/assets/worker-Dk2Rqope.js": "9e17596dee8b50cd2f6364f6187f72a8d35ee54570b5a36f12a3ebd9676387c1",
+    "showcase.mp4": "6136757315dd3565568d718a4c6b6675afed86e848cfc56ed51a14d45a916523",
+    "reports/showcase-ffprobe.json": "bdd96ed65cedd33dfddcea765ed4d9e087650f5665fe1b8f4a5a67a39835b728",
+    "reports/showcase.json": "97e92bd89ab123d05b558de22c10c3eb7c9e58160f579c62504be6d097391b6c",
+    "reports/showcase-actions.json": "11ef1676cc93412a69b0c4e6dd6dacb0d8f713cbe8cccccc42d8ba83517a037b",
+    "Start.html": "f21addca1bc81a63ba21204a41843d5d5c92c668ba0d946356501279e8805fd6",
+    "examples/studio.json": "cd135a28130275412999ef827e89ba861215e7de9500f4a245a8ce0eb2d5d4d2",
+    "examples/newborn.json": "3e9a19e8a4e25bbc60cc388c80d6aff879ded844606514d0910fcead05eb98ca"
+  }
+}

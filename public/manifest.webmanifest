@@ -1,0 +1,12 @@
+{
+  "name":"地球 Online · 人生模拟器",
+  "short_name":"地球 Online",
+  "description":"为人生分配时间，与 3,072 位市民共享一个不断演化的经济世界。",
+  "lang":"zh-CN","display":"standalone","start_url":"./","scope":"./",
+  "background_color":"#0c1324","theme_color":"#0c1324",
+  "icons":[
+    {"src":"./icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"},
+    {"src":"./earth.svg","sizes":"any","type":"image/svg+xml"}
+  ]
+}

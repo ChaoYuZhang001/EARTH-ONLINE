@@ -1,0 +1,12 @@
+{
+  "engine": "159.0.8154.113",
+  "source": "http://127.0.0.1:4180/",
+  "passed": true,
+  "checks": [
+    "Desktop · backed up three distinct manual positions in one export",
+    "Phone viewport · preserved occupied slot, restored both empty slots and all NPCs after reload",
+    "Incomplete export rejected, all previously loaded saves unchanged",
+    "Switch-back slot survived both reload and invalid import"
+  ],
+  "errors": []
+}

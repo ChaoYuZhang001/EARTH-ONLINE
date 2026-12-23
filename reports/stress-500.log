@@ -1,0 +1,260 @@
+Starting 500 games, 5 processes, 3072 residents per world. RNG 51530234
+10/500 elapsed 19s errors 0
+20/500 elapsed 31s errors 0
+30/500 elapsed 40s errors 0
+40/500 elapsed 50s errors 0
+50/500 elapsed 57s errors 0
+60/500 elapsed 69s errors 0
+70/500 elapsed 80s errors 0
+80/500 elapsed 88s errors 0
+90/500 elapsed 97s errors 0
+100/500 elapsed 107s errors 0
+110/500 elapsed 117s errors 0
+120/500 elapsed 127s errors 0
+130/500 elapsed 140s errors 0
+140/500 elapsed 146s errors 0
+150/500 elapsed 155s errors 0
+160/500 elapsed 169s errors 0
+170/500 elapsed 179s errors 0
+180/500 elapsed 189s errors 0
+190/500 elapsed 200s errors 0
+200/500 elapsed 215s errors 0
+210/500 elapsed 229s errors 0
+220/500 elapsed 247s errors 0
+230/500 elapsed 259s errors 0
+240/500 elapsed 273s errors 0
+250/500 elapsed 287s errors 0
+260/500 elapsed 302s errors 0
+270/500 elapsed 311s errors 0
+280/500 elapsed 321s errors 0
+290/500 elapsed 332s errors 0
+300/500 elapsed 344s errors 0
+310/500 elapsed 360s errors 0
+320/500 elapsed 375s errors 0
+330/500 elapsed 386s errors 0
+340/500 elapsed 398s errors 0
+350/500 elapsed 409s errors 0
+360/500 elapsed 419s errors 0
+370/500 elapsed 432s errors 0
+380/500 elapsed 444s errors 0
+390/500 elapsed 462s errors 0
+400/500 elapsed 472s errors 0
+410/500 elapsed 487s errors 0
+420/500 elapsed 497s errors 0
+430/500 elapsed 512s errors 0
+440/500 elapsed 521s errors 0
+450/500 elapsed 533s errors 0
+460/500 elapsed 540s errors 0
+470/500 elapsed 553s errors 0
+480/500 elapsed 567s errors 0
+490/500 elapsed 577s errors 0
+500/500 elapsed 610s errors 0
+{
+  "engine": {
+    "commands.ts": "fd9ab3663882bb78a191ce672d5c9117e02934e1a58853b7aae90cf9dd656b22",
+    "content.ts": "67a29f56bd5a2940147868ffd6dc0e25f18462e7a0c25517f22caef571165861",
+    "core.ts": "8709383a275a9dfdb24f98f8be449833cb1a797e236dbfcf68665d1e6af538aa",
+    "economy.ts": "db7fb06bfdd45d6b131ad740578a906136f61a0b80d014fc37fa3ea7c144352b",
+    "events.ts": "9f8687e08a546913cf2014c1c2116d4312fb00b2569780f0e1218046a4cdc9aa",
+    "life.ts": "fc3d7b8046b08e6119981af2cc3a7d4c64017b1f229546914f63e46f8227d59e",
+    "model.ts": "7040f328fb2f3355fc67e27bc75d522e20602c1ff2f2e02b0d2a91c089113f46",
+    "month.ts": "59511bc781f33d750b5e33a1a9853b027a7e7feee725f456b38e943e4e4164bd",
+    "random.ts": "95187a2faa6cc1561123eb69e20b55d14416314df808a9386e3943ab0f584fa7",
+    "storage.ts": "d464186f944996faece7384ff7ab8be3a18369fff8fbb33f42f1930e3b10b764"
+  },
+  "workers": 5,
+  "startedUTC": "2026-12-22T16:41:57.703Z",
+  "completedUTC": "2026-12-22T16:52:07.906Z",
+  "command": "node scripts/stress.ts 500 51530234",
+  "seconds": 610.203,
+  "attempted": 500,
+  "passed": 500,
+  "errors": [],
+  "thresholds": {
+    "cpi30": [
+      0.55,
+      4
+    ],
+    "cpiFull": [
+      0.35,
+      32
+    ],
+    "inflation": [
+      -0.13,
+      0.18
+    ],
+    "unemployment": [
+      0.006,
+      0.24
+    ],
+    "realHome": [
+      0.38,
+      2.8
+    ],
+    "quoteToFair": [
+      0.08,
+      4.2
+    ],
+    "rate": [
+      0.002,
+      0.14
+    ]
+  },
+  "uniqueSeeds": 500,
+  "demographicCombinations": 500,
+  "citySize": 3072,
+  "marketMonths": 463095,
+  "lifeMonths": 449720,
+  "agentMonths": 1422627840,
+  "events": 58715,
+  "age": [
+    18,
+    100
+  ],
+  "cpi30": [
+    1.6087245259151133,
+    2.273952828802593
+  ],
+  "cpi30mean": 1.9917163177842394,
+  "inflation": [
+    -0.019895608640214446,
+    0.06734061526485413
+  ],
+  "unemployment": [
+    0.02701822916666663,
+    0.09798177083333337
+  ],
+  "rate": [
+    0.003,
+    0.06517742011866837
+  ],
+  "realHome": [
+    0.8723995964279242,
+    1.2353039316824364
+  ],
+  "quoteToFair": [
+    0.5104065518842923,
+    1.4612544516655515
+  ],
+  "cpiFull": [
+    0.9996221594110303,
+    11.017219592061128
+  ],
+  "crashes30": 2695,
+  "crashes": 4307,
+  "earlyEndingsWith30YearsObserved": 110,
+  "observedAt30": 500,
+  "outcomesByPolicy": {
+    "balanced": {
+      "games": 56,
+      "meanAge": 90.48,
+      "meanScore": 1139.21,
+      "meanNet": 7446752.18,
+      "meanCertificates": 5,
+      "meanHighestJobRank": 4
+    },
+    "study": {
+      "games": 56,
+      "meanAge": 89.21,
+      "meanScore": 1067.68,
+      "meanNet": 8398978.63,
+      "meanCertificates": 4.77,
+      "meanHighestJobRank": 4
+    },
+    "career": {
+      "games": 56,
+      "meanAge": 89.71,
+      "meanScore": 1139.45,
+      "meanNet": 12887274.21,
+      "meanCertificates": 5,
+      "meanHighestJobRank": 4
+    },
+    "joy": {
+      "games": 56,
+      "meanAge": 91.46,
+      "meanScore": 1151.29,
+      "meanNet": 7996923.31,
+      "meanCertificates": 5,
+      "meanHighestJobRank": 4
+    },
+    "artist": {
+      "games": 56,
+      "meanAge": 89.93,
+      "meanScore": 1138.39,
+      "meanNet": 10079756.26,
+      "meanCertificates": 5,
+      "meanHighestJobRank": 4
+    },
+    "business": {
+      "games": 55,
+      "meanAge": 88.62,
+      "meanScore": 935,
+      "meanNet": 27526209.24,
+      "meanCertificates": 5,
+      "meanHighestJobRank": 2.65
+    },
+    "invest": {
+      "games": 55,
+      "meanAge": 91.15,
+      "meanScore": 1177.4,
+      "meanNet": 42549675.13,
+      "meanCertificates": 5,
+      "meanHighestJobRank": 4
+    },
+    "burn": {
+      "games": 55,
+      "meanAge": 18.75,
+      "meanScore": 402.71,
+      "meanNet": 91754.81,
+      "meanCertificates": 0,
+      "meanHighestJobRank": 0
+    },
+    "idle": {
+      "games": 55,
+      "meanAge": 20.09,
+      "meanScore": 296.4,
+      "meanNet": -32984.25,
+      "meanCertificates": 0,
+      "meanHighestJobRank": 0
+    }
+  },
+  "countries": {
+    "印度": 59,
+    "英国": 64,
+    "肯尼亚": 70,
+    "日本": 56,
+    "美国": 68,
+    "澳大利亚": 64,
+    "中国": 57,
+    "巴西": 62
+  },
+  "families": {
+    "书香门第": 96,
+    "普通家庭": 131,
+    "富裕家庭": 34,
+    "工薪家庭": 131,
+    "清寒之家": 54,
+    "经商世家": 54
+  },
+  "policies": {
+    "balanced": 56,
+    "study": 56,
+    "career": 56,
+    "joy": 56,
+    "artist": 56,
+    "business": 55,
+    "invest": 55,
+    "burn": 55,
+    "idle": 55
+  },
+  "endings": {
+    "桃李满城": 33,
+    "百岁玩家": 34,
+    "财富自由": 152,
+    "城市传说": 104,
+    "大器晚成": 52,
+    "燃烧殆尽": 55,
+    "信用归零": 55,
+    "光荣退休": 15
+  }
+}

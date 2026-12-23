@@ -1,0 +1,173 @@
+{
+  "sha256": "6136757315dd3565568d718a4c6b6675afed86e848cfc56ed51a14d45a916523",
+  "passed": true,
+  "results": [
+    {
+      "name": "Chrome",
+      "engine": "159.0.8154.113",
+      "width": 1920,
+      "height": 1080,
+      "duration": 80,
+      "progress": 0.403132,
+      "frames": [
+        {
+          "position": 1.75,
+          "meanLuma": 104,
+          "dynamicRange": 240,
+          "code": 0
+        },
+        {
+          "position": 9.2,
+          "meanLuma": 23,
+          "dynamicRange": 245,
+          "code": 0
+        },
+        {
+          "position": 20.3,
+          "meanLuma": 32,
+          "dynamicRange": 239,
+          "code": 0
+        },
+        {
+          "position": 32.89,
+          "meanLuma": 32,
+          "dynamicRange": 238,
+          "code": 0
+        },
+        {
+          "position": 45.71,
+          "meanLuma": 30,
+          "dynamicRange": 233,
+          "code": 0
+        },
+        {
+          "position": 51.22,
+          "meanLuma": 26,
+          "dynamicRange": 228,
+          "code": 0
+        },
+        {
+          "position": 53.48,
+          "meanLuma": 25,
+          "dynamicRange": 246,
+          "code": 0
+        },
+        {
+          "position": 58.11,
+          "meanLuma": 25,
+          "dynamicRange": 247,
+          "code": 0
+        },
+        {
+          "position": 64.22,
+          "meanLuma": 31,
+          "dynamicRange": 247,
+          "code": 0
+        },
+        {
+          "position": 71.52,
+          "meanLuma": 24,
+          "dynamicRange": 247,
+          "code": 0
+        },
+        {
+          "position": 74.73,
+          "meanLuma": 24,
+          "dynamicRange": 248,
+          "code": 0
+        },
+        {
+          "position": 78.56,
+          "meanLuma": 64,
+          "dynamicRange": 243,
+          "code": 0
+        }
+      ],
+      "reachedEnd": true
+    },
+    {
+      "name": "WebKit",
+      "engine": "26.5",
+      "width": 1920,
+      "height": 1080,
+      "duration": 80,
+      "progress": 0.3917870160011903,
+      "frames": [
+        {
+          "position": 1.75,
+          "meanLuma": 111,
+          "dynamicRange": 243,
+          "code": 0
+        },
+        {
+          "position": 9.2,
+          "meanLuma": 23,
+          "dynamicRange": 246,
+          "code": 0
+        },
+        {
+          "position": 20.3,
+          "meanLuma": 33,
+          "dynamicRange": 242,
+          "code": 0
+        },
+        {
+          "position": 32.89,
+          "meanLuma": 33,
+          "dynamicRange": 241,
+          "code": 0
+        },
+        {
+          "position": 45.71,
+          "meanLuma": 32,
+          "dynamicRange": 236,
+          "code": 0
+        },
+        {
+          "position": 51.22,
+          "meanLuma": 26,
+          "dynamicRange": 233,
+          "code": 0
+        },
+        {
+          "position": 53.48,
+          "meanLuma": 26,
+          "dynamicRange": 248,
+          "code": 0
+        },
+        {
+          "position": 58.11,
+          "meanLuma": 26,
+          "dynamicRange": 248,
+          "code": 0
+        },
+        {
+          "position": 64.22,
+          "meanLuma": 32,
+          "dynamicRange": 248,
+          "code": 0
+        },
+        {
+          "position": 71.52,
+          "meanLuma": 24,
+          "dynamicRange": 248,
+          "code": 0
+        },
+        {
+          "position": 74.73,
+          "meanLuma": 25,
+          "dynamicRange": 249,
+          "code": 0
+        },
+        {
+          "position": 78.56,
+          "meanLuma": 69,
+          "dynamicRange": 244,
+          "code": 0
+        }
+      ],
+      "reachedEnd": true
+    }
+  ],
+  "errors": []
+}

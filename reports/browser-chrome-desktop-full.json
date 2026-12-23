@@ -1,0 +1,25 @@
+{
+  "name": "chrome-desktop-full",
+  "engine": "159.0.8154.113",
+  "source": "http://127.0.0.1:4173/",
+  "checks": [
+    "Starter life, 3072 residents, unobscured CTA and horizontal fit",
+    "Plan steppers, hard time cap and persisted adjustment",
+    "Month settlement, suspended choice survives reload, delayed consequence created",
+    "Full-screen landscape, patch notes, synthesized music and motion switches",
+    "Medical diagnosis, charge and finance statement",
+    "Manual slot and complete JSON export",
+    "Certificate and job application",
+    "Network node conversation, industry filter, meet a live resident",
+    "Market graph, cash reconciliation for buy and sell, borrowing and repayment",
+    "Manual load and import preserve clock, finances and RNG",
+    "Timeline playback, 10 endings, 16 badges, 5 legacies",
+    "Long autopilot interrupted from the UI, auto backup and manual save retained",
+    "Autopilot to final score, new birth roll, inherited perk, infant event, previous backup",
+    "Prior life saved with independent timeline",
+    "Offline service worker reload",
+    "No page exceptions, console errors or unexpected dialogs"
+  ],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c1425">
+<link rel="icon" href="public/earth.svg">
+<title>地球 Online · 一生与下一生</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#f3f7ff;--hint:#a2b4ce;--mint:#61f0c6;--edge:#2b3c56;--night:#0c1425;--panel:#142035;--blue:#80baff}
+body{margin:0;font:15px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:radial-gradient(820px 470px at 28% 20%,#182c44,transparent),var(--night);min-height:100vh}
+button,a{font:inherit;color:inherit;touch-action:manipulation;text-decoration:none;cursor:pointer}
+button{border:0;background:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+a:hover{color:var(--mint)}
+.wrap{margin:auto;width:min(1390px,93%)}
+header{background:#0d1526de;border-bottom:1px solid #263850}
+.bar,.brand,.links,.split,.card,.topline,.start,.status,.links a,.save,.play{display:flex;align-items:center}
+.bar,.split,.card,.topline{justify-content:space-between}
+.bar{min-height:72px}
+.brand{gap:9px;font-size:23px;font-weight:800}
+.brand b{font:900 18px/1 Menlo,Consolas,monospace;letter-spacing:1.7px;color:var(--mint)}
+.brand img{width:39px;height:39px}
+.links{gap:25px}
+.links a{min-height:42px;gap:6px}
+.links .start{color:#102731;background:var(--mint);border-radius:9px;padding:7px 20px;font-weight:750;box-shadow:0 3px #27816e}
+.links .start:hover{background:#92ffde}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.topline{margin:26px 1px 16px;align-items:flex-end;gap:20px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(24px,2.25vw,33px);line-height:1.2;letter-spacing:1.4px}
+.status{gap:12px;font-size:14px;color:var(--hint)}
+.status em{font-style:normal;color:var(--mint);font-weight:500}
+.status em:before{content:"";display:inline-block;background:var(--mint);box-shadow:0 0 10px #60ffc163;width:7px;height:7px;border-radius:50%;margin:0 8px 2px 0}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(286px,23%);gap:18px;align-items:stretch}
+.player{position:relative;display:flex;align-items:center;overflow:hidden;background:#080f20;border-radius:15px;isolation:isolate;box-shadow:0 0 0 1px #344761,0 20px 45px -30px #000b;align-self:center}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.play{position:absolute;background:#071425db;box-shadow:0 12px 40px -10px #071222c2;backdrop-filter:blur(10px);border:2px solid #8affe2;border-radius:50%;width:78px;aspect-ratio:1;top:50%;left:50%;transform:translate(-50%,-50%);justify-content:center;color:var(--mint)}
+.play svg{width:34px;height:34px;fill:currentColor}
+.play:hover{background:#122f43}
+[hidden]{display:none!important}
+.error{position:absolute;padding:20px;left:8%;right:8%;text-align:center;background:#151e32}
+.error a{color:var(--mint)}
+aside{display:flex;flex-direction:column;padding:12px;background:#141f33;border:1px solid var(--edge);border-radius:15px}
+aside .split{padding:2px 10px 10px;gap:8px}
+h2{font-size:18px;line-height:1.35}
+.clock,.chapters time,.jump{font:500 14px/1.2 ui-monospace,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+.clock{color:var(--hint);font-size:13px}
+output{color:var(--mint)}
+.chapters{display:grid;grid-template-rows:repeat(10,minmax(37px,1fr));gap:1px;flex:1}
+.chapters button{display:flex;align-items:center;text-align:left;gap:16px;padding:3px 11px;white-space:nowrap;font-size:15px;border-radius:8px;color:#d1ddf2}
+.chapters button:hover{background:#1d2e47}
+.chapters time{color:#8ca2c3;font-size:13px}
+.chapters button[aria-current]{color:var(--mint);background:#1c393f}
+.chapters button[aria-current] time{color:inherit}
+.chapters button[aria-current]:after{content:"";width:0;height:0;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:8px solid var(--mint);margin-left:auto}
+.takeover{margin:26px 0 12px;gap:16px}
+.sub,footer,.card p{font-size:14px;color:var(--hint)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:linear-gradient(105deg,#172840,#141f33);border-radius:13px;border:1px solid #30435d;padding:17px 20px;gap:12px}
+h3{font-size:18px;line-height:1.5}
+.card p{margin-top:4px}
+.jump{display:inline-flex;align-items:center;gap:5px;color:var(--blue);margin-left:8px;padding:4px;font-size:13px}
+.jump:hover{color:#b3dcff}
+.jump svg{width:14px;height:14px}
+.save{white-space:nowrap;gap:7px;border:1px solid #3f5673;padding:10px 14px;border-radius:9px;font-weight:600;font-size:14px}
+.save:hover{border-color:var(--mint)}
+footer{margin:20px 0 0;padding:0 2px max(24px,env(safe-area-inset-bottom));gap:18px}
+footer a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#526283}
+@media(max-width:1140px){
+ .stage{grid-template-columns:minmax(0,1fr) 251px;gap:12px}
+ aside{padding:9px}
+ aside .split{padding:2px 6px 9px}
+ .chapters{grid-template-rows:repeat(10,minmax(33px,1fr))}
+ .chapters button{padding:2px 8px;font-size:14px;gap:11px}
+ .card{padding:14px}
+ .card p{font-size:13px}
+}
+@media(max-width:980px){
+ .stage{display:block}
+ aside{margin-top:14px}
+ .chapters{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(5,minmax(39px,auto));grid-auto-flow:column;gap:3px}
+ .takeover{align-items:flex-start;flex-direction:column;gap:5px}
+ .card{flex-wrap:wrap}
+}
+@media(max-width:680px){
+ .wrap{width:calc(100% - 28px)}
+ .bar{min-height:63px}
+ .brand{font-size:18px;gap:5px}
+ .brand img{width:32px;height:32px}
+ .brand b{font-size:13px}
+ .links{gap:13px;font-size:14px}
+ .links a{min-height:37px}
+ .links .start{padding:6px 12px}
+ .links svg,.extra,.resolution{display:none}
+ .topline{margin:21px 0 15px;gap:10px;align-items:center}
+ h1{letter-spacing:.4px}
+ .play{width:56px}
+ .play svg{width:27px;height:27px}
+ aside{padding:12px 10px}
+ .chapters{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:4px}
+ .chapters button{flex-direction:column;align-items:flex-start;scroll-snap-align:start;gap:5px;padding:10px 13px;background:#1c2d47;font-size:14px}
+ .chapters button[aria-current]:after{display:none}
+ .cards{grid-template-columns:1fr;gap:12px}
+ .card{padding:15px}
+ .takeover{margin-top:20px}
+ footer.split{align-items:flex-start;gap:9px;flex-direction:column;font-size:13px}
+ .save{padding:10px}
+}
+@media(max-width:410px){
+ .links{gap:10px;font-size:13px}
+ .links .start{padding-inline:10px}
+ .brand b{font-size:12px;letter-spacing:1px}
+ .status{font-size:13px}
+ .card{align-items:flex-start}
+ h3{font-size:16px}
+ .sub{font-size:13px}
+}
+@media(max-width:350px){.brand b{display:none}.status{font-size:12px}.links{gap:8px}.topline{gap:4px}h1{font-size:21px}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><img src="public/earth.svg" alt="">地球 <b>ONLINE</b></div>
+  <nav class="links"><a href="reports/validation.html"><svg viewBox="0 0 24 24"><path d="M3 3v18h18M7 14l5-6 4 4 5-7"/></svg>人生实验室</a><a href="EarthOnline.html" class="start">开始游戏<svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></nav>
+</div></header>
+<main class="wrap">
+  <div class="topline"><h1>一生与下一生</h1><div class="status"><em>实机演示</em><span class="resolution">1080p · 60 fps</span></div></div>
+  <section class="stage" aria-label="实机演示与章节">
+   <div class="player">
+    <video src="showcase.mp4" poster="docs/cover.jpg" controls playsinline preload="auto" aria-label="地球 Online 实机演示"></video>
+    <button class="play" aria-label="播放实机演示" hidden><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg></button>
+    <div hidden class="error">当前浏览器没有加载影片。请将整个交付包解压后打开本页，或<a href="showcase.mp4">直接播放 MP4</a>。</div>
+   </div>
+   <aside>
+     <div class="split"><h2>章节</h2><div class="clock"><output>00:00</output> / 01:20</div></div>
+     <nav class="chapters" aria-label="选择实机片段">
+       <button data-time="0"><time>00:00</time>上海，18 岁</button>
+       <button data-time="4"><time>00:04</time>猫咪创业邀请</button>
+       <button data-time="18"><time>00:18</time>内推、考证与入职</button>
+       <button data-time="29"><time>00:29</time>3,072 人的市场</button>
+       <button data-time="39"><time>00:39</time>工作室第一次发薪</button>
+       <button data-time="46"><time>00:46</time>托管到人生终点</button>
+       <button data-time="56"><time>00:56</time>回放人生时间轴</button>
+       <button data-time="62"><time>01:02</time>带着天赋重生</button>
+       <button data-time="68"><time>01:08</time>电脑与手机分屏</button>
+       <button data-time="76"><time>01:16</time>下一次的人生</button>
+     </nav>
+   </aside>
+  </section>
+  <div class="split takeover"><h2>从片中接手</h2><p class="sub">在游戏的「本地存档」中导入 JSON。导入会合并图鉴，想从零收集可先用独立浏览器档案试玩。</p></div>
+  <section class="cards" aria-label="存档下载">
+   <article class="card">
+    <div><h3>18 岁的创业者 <button data-time="45.2" class="jump" aria-label="回看发薪"><svg viewBox="0 0 24 24"><path d="M6 4v16l14-8z"/></svg>00:45</button></h3>
+    <p>林远发出了第一笔工资。首月亏损 2,497 元，接下来呢？</p></div>
+    <a class="save" download="studio.json" href="examples/studio.json"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>创业档</a>
+   </article>
+   <article class="card">
+    <div><h3>0 岁的继承人 <button data-time="68" class="jump" aria-label="回看第一个月"><svg viewBox="0 0 24 24"><path d="M6 4v16l14-8z"/></svg>01:08</button></h3>
+    <p>带着前世的「时间管理」，迎接凌晨三点的家庭发布会。</p></div>
+    <a class="save" download="newborn.json" href="examples/newborn.json"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>新生档</a>
+   </article>
+  </section>
+  <footer class="split"><span>本地单人游戏 · 存档也可直接从 examples 文件夹选择</span><span><a href="showcase.mp4">打开 MP4</a>　<a href="reports/showcase.srt" download>字幕稿</a>　<a href="README.md">游玩说明</a></span></footer>
+</main>
+<script>
+const video=document.querySelector('video'), start=document.querySelector('.play'), err=document.querySelector('.error')
+const chapters=Array.from(document.querySelectorAll('.chapters button')), rail=document.querySelector('.chapters')
+let last=-1
+function update(){
+ const t=video.currentTime||0,idx=chapters.reduce((n,c,i)=>Number(c.dataset.time)<=t+.001?i:n,0)
+ const pad=n=>String(Math.floor(n)).padStart(2,'0')
+ document.querySelector('output').value=pad(t/60)+':'+pad(t%60)
+ if(last===idx)return
+ if(last>=0)chapters[last].removeAttribute('aria-current')
+ last=idx
+ const c=chapters[idx]
+ c.setAttribute('aria-current','time')
+ if(rail.scrollWidth>rail.clientWidth+1){
+   const rect=c.getBoundingClientRect(),wrap=rail.getBoundingClientRect()
+   if(rect.left<wrap.left||rect.right>wrap.right)rail.scrollLeft+=rect.left-wrap.left-(wrap.width-rect.width)/2
+ }
+}
+const fault=()=>{err.hidden=false;start.hidden=true}
+video.addEventListener('error',fault)
+video.addEventListener('playing',()=>{err.hidden=start.hidden=true})
+video.controls=false
+video.addEventListener('play',()=>{start.hidden=true;video.controls=true})
+video.addEventListener('ended',()=>{start.hidden=false;video.controls=false})
+video.addEventListener('click',()=>{if(!video.controls)play()})
+for(const event of ['loadedmetadata','timeupdate','seeking','seeked','ended'])video.addEventListener(event,update)
+async function play(t){
+ try{
+   if(t!=null)video.currentTime=t+([18,29,39,56,62].includes(t)?.22:0)
+   else if(video.ended)video.currentTime=0
+   if(video.getBoundingClientRect().top<0)video.scrollIntoView({block:'center'})
+   await video.play()
+ }catch(e){if(video.error)fault();else if(video.paused)start.hidden=false}
+}
+for(const b of document.querySelectorAll('[data-time]'))b.addEventListener('click',()=>play(Number(b.dataset.time)))
+start.addEventListener('click',()=>play())
+if(video.error)fault()
+else start.hidden=false
+update()
+</script>
+</body>
+</html>

@@ -1,0 +1,2542 @@
+{
+  "pc": {
+    "engine": "159.0.8154.113",
+    "source": "http://127.0.0.1:4180/",
+    "assets": [
+      "/assets/index-80oPRwf5.js",
+      "/assets/index-BgF1Wy5m.css"
+    ],
+    "mobile": false,
+    "viewport": {
+      "width": 1440,
+      "height": 810
+    },
+    "trace": [
+      {
+        "at": 0,
+        "t": 0,
+        "type": "take",
+        "name": "opening",
+        "start": 0,
+        "end": 18,
+        "capture": true
+      },
+      {
+        "at": 0,
+        "t": 0,
+        "type": "frame size",
+        "pixels": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "at": 0,
+        "t": 0,
+        "type": "observed",
+        "name": "pc-0000-sunrise",
+        "view": [
+          "全景模式",
+          null
+        ]
+      },
+      {
+        "at": 96,
+        "t": 1.6,
+        "type": "observed",
+        "name": "pc-0096-title",
+        "view": [
+          "全景模式",
+          null
+        ]
+      },
+      {
+        "at": 210,
+        "t": 3.5,
+        "type": "input",
+        "label": "返回人生",
+        "x": 180,
+        "y": 593
+      },
+      {
+        "at": 270,
+        "t": 4.5,
+        "type": "observed",
+        "name": "pc-0270-baseline",
+        "view": [
+          "主页",
+          null
+        ]
+      },
+      {
+        "at": 336,
+        "t": 5.6,
+        "type": "input",
+        "label": "增加兼职打工",
+        "x": 970,
+        "y": 515
+      },
+      {
+        "at": 387,
+        "t": 6.45,
+        "type": "input",
+        "label": "增加副业创作",
+        "x": 970,
+        "y": 570
+      },
+      {
+        "at": 429,
+        "t": 7.15,
+        "type": "observed",
+        "name": "pc-0429-budget",
+        "view": [
+          "主页",
+          null
+        ]
+      },
+      {
+        "at": 486,
+        "t": 8.1,
+        "type": "input",
+        "label": "进入下月",
+        "x": 836,
+        "y": 713
+      },
+      {
+        "at": 563,
+        "t": 9.383,
+        "type": "observed",
+        "name": "pc-0563-invitation",
+        "view": [
+          "人生岔路",
+          "一份「有前途」的邀请"
+        ]
+      },
+      {
+        "at": 663,
+        "t": 11.05,
+        "type": "input",
+        "label": "接受邀请",
+        "x": 829,
+        "y": 489
+      },
+      {
+        "at": 704,
+        "t": 11.733,
+        "type": "observed",
+        "name": "pc-0704-impact",
+        "view": [
+          "主页",
+          "实务 +3，结识创业者，2 个月后看结果 · 夏以宁"
+        ]
+      },
+      {
+        "at": 747,
+        "t": 12.45,
+        "type": "input",
+        "label": "进入下月",
+        "x": 801,
+        "y": 713
+      },
+      {
+        "at": 786,
+        "t": 13.1,
+        "type": "observed",
+        "name": "pc-0786-passage",
+        "view": [
+          "主页",
+          null
+        ]
+      },
+      {
+        "at": 828,
+        "t": 13.8,
+        "type": "input",
+        "label": "进入下月",
+        "x": 824,
+        "y": 713
+      },
+      {
+        "at": 906,
+        "t": 15.1,
+        "type": "observed",
+        "name": "pc-0906-payoff",
+        "view": [
+          "后续回响",
+          "天使投资人来了"
+        ]
+      },
+      {
+        "at": 996,
+        "t": 16.6,
+        "type": "input",
+        "label": "负责团队运营",
+        "x": 805,
+        "y": 599
+      },
+      {
+        "at": 1029,
+        "t": 17.15,
+        "type": "observed",
+        "name": "pc-1029-winter",
+        "view": [
+          "主页",
+          "实务 +4，亲密度 +10 · 苏星遥"
+        ]
+      },
+      {
+        "at": 1080,
+        "t": 18,
+        "type": "encoded",
+        "name": "opening",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 1080,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 488.564,
+        "sha256": "107bbc0585888579370ab18766fad8089c02831e7c06efd999d00849cbbeff98"
+      },
+      {
+        "at": 1080,
+        "t": 18,
+        "type": "take",
+        "name": "career",
+        "start": 18,
+        "end": 29,
+        "capture": true
+      },
+      {
+        "at": 1080,
+        "t": 18,
+        "type": "input",
+        "label": "社交网络",
+        "x": 757,
+        "y": 32
+      },
+      {
+        "at": 1143,
+        "t": 19.05,
+        "type": "input",
+        "label": "查看周以宁",
+        "x": 483,
+        "y": 638
+      },
+      {
+        "at": 1158,
+        "t": 19.3,
+        "type": "observed",
+        "name": "pc-1158-ties",
+        "view": [
+          "社交网络",
+          null
+        ]
+      },
+      {
+        "at": 1186,
+        "t": 19.767,
+        "type": "input",
+        "label": "查看苏星遥",
+        "x": 630,
+        "y": 480
+      },
+      {
+        "at": 1221,
+        "t": 20.35,
+        "type": "input",
+        "label": "求内推",
+        "x": 1044,
+        "y": 629
+      },
+      {
+        "at": 1263,
+        "t": 21.05,
+        "type": "observed",
+        "name": "pc-1263-referral",
+        "view": [
+          "社交网络",
+          "苏星遥愿意内推你，4 个月内面试成功率 +34%"
+        ]
+      },
+      {
+        "at": 1314,
+        "t": 21.9,
+        "type": "input",
+        "label": "成长路线",
+        "x": 620,
+        "y": 32
+      },
+      {
+        "at": 1351,
+        "t": 22.517,
+        "type": "observed",
+        "name": "pc-1351-career",
+        "view": [
+          "成长路线",
+          null
+        ]
+      },
+      {
+        "at": 1389,
+        "t": 23.15,
+        "type": "input",
+        "label": "学业路线",
+        "x": 244,
+        "y": 193
+      },
+      {
+        "at": 1427,
+        "t": 23.783,
+        "type": "observed",
+        "name": "pc-1427-education",
+        "view": [
+          "成长路线",
+          null
+        ]
+      },
+      {
+        "at": 1467,
+        "t": 24.45,
+        "type": "input",
+        "label": "资格认证",
+        "x": 365,
+        "y": 193
+      },
+      {
+        "at": 1522,
+        "t": 25.367,
+        "type": "input",
+        "label": "参加考试",
+        "x": 830,
+        "y": 505
+      },
+      {
+        "at": 1550,
+        "t": 25.833,
+        "type": "observed",
+        "name": "pc-1550-diploma",
+        "view": [
+          "成长路线",
+          "取得「数据分析师」"
+        ]
+      },
+      {
+        "at": 1582,
+        "t": 26.367,
+        "type": "input",
+        "label": "职业晋升",
+        "x": 123,
+        "y": 193
+      },
+      {
+        "at": 1651,
+        "t": 27.517,
+        "type": "input",
+        "label": "投递简历 · 测试助理",
+        "x": 483,
+        "y": 700
+      },
+      {
+        "at": 1694,
+        "t": 28.233,
+        "type": "observed",
+        "name": "pc-1694-work",
+        "view": [
+          "成长路线",
+          "入职成功 · 测试助理"
+        ]
+      },
+      {
+        "at": 1740,
+        "t": 29,
+        "type": "encoded",
+        "name": "career",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 660,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 191.374,
+        "sha256": "8c9863dd43272fdaebf658cb921c24be0a882be42ca6caac1f1274a34e7eb4e9"
+      },
+      {
+        "at": 1740,
+        "t": 29,
+        "type": "take",
+        "name": "markets",
+        "start": 29,
+        "end": 39,
+        "capture": true
+      },
+      {
+        "at": 1740,
+        "t": 29,
+        "type": "input",
+        "label": "经济市场",
+        "x": 894,
+        "y": 32
+      },
+      {
+        "at": 1790,
+        "t": 29.833,
+        "type": "observed",
+        "name": "pc-1790-city",
+        "view": [
+          "经济市场",
+          null
+        ]
+      },
+      {
+        "at": 1833,
+        "t": 30.55,
+        "type": "input",
+        "label": "住宅均价\n¥137.5万\n环比 +0.79%",
+        "x": 987,
+        "y": 292
+      },
+      {
+        "at": 1881,
+        "t": 31.35,
+        "type": "input",
+        "label": "10 年",
+        "x": 863,
+        "y": 399
+      },
+      {
+        "at": 2026,
+        "t": 33.767,
+        "type": "observed",
+        "name": "pc-2026-price",
+        "view": [
+          "经济市场",
+          null
+        ]
+      },
+      {
+        "at": 2068,
+        "t": 34.467,
+        "type": "input",
+        "label": "基准利率\n2.57%\n环比 +1.09%",
+        "x": 720,
+        "y": 292
+      },
+      {
+        "at": 2143,
+        "t": 35.717,
+        "type": "observed",
+        "name": "pc-2143-sectors",
+        "view": [
+          "经济市场",
+          null
+        ]
+      },
+      {
+        "at": 2182,
+        "t": 36.367,
+        "type": "input",
+        "label": "智能科技\n156.43\n+0.69%\n+6.8%\n525",
+        "x": 467,
+        "y": 502
+      },
+      {
+        "at": 2258,
+        "t": 37.633,
+        "type": "input",
+        "label": "确认买入",
+        "x": 1151,
+        "y": 583
+      },
+      {
+        "at": 2300,
+        "t": 38.333,
+        "type": "observed",
+        "name": "pc-2300-fund",
+        "view": [
+          "经济市场",
+          "买入智能科技 ¥1,000"
+        ]
+      },
+      {
+        "at": 2340,
+        "t": 39,
+        "type": "encoded",
+        "name": "markets",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 600,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 172.301,
+        "sha256": "a2723fd68e78b81b3258902c29791286a5a79602c576f415cbba63c31895232b"
+      },
+      {
+        "at": 2340,
+        "t": 39,
+        "type": "take",
+        "name": "studio",
+        "start": 39,
+        "end": 46,
+        "capture": true
+      },
+      {
+        "at": 2340,
+        "t": 39,
+        "type": "input",
+        "label": "成长路线",
+        "x": 620,
+        "y": 32
+      },
+      {
+        "at": 2378,
+        "t": 39.633,
+        "type": "input",
+        "label": "创业经营",
+        "x": 486,
+        "y": 193
+      },
+      {
+        "at": 2436,
+        "t": 40.6,
+        "type": "observed",
+        "name": "pc-2436-pitch",
+        "view": [
+          "成长路线",
+          null
+        ]
+      },
+      {
+        "at": 2474,
+        "t": 41.233,
+        "type": "input",
+        "label": "创办智能科技工作室",
+        "x": 483,
+        "y": 704
+      },
+      {
+        "at": 2545,
+        "t": 42.417,
+        "type": "input",
+        "label": "高薪留才",
+        "x": 740,
+        "y": 438
+      },
+      {
+        "at": 2589,
+        "t": 43.15,
+        "type": "input",
+        "label": "人生主页",
+        "x": 484,
+        "y": 32
+      },
+      {
+        "at": 2636,
+        "t": 43.933,
+        "type": "input",
+        "label": "进入下月",
+        "x": 801,
+        "y": 713
+      },
+      {
+        "at": 2681,
+        "t": 44.683,
+        "type": "input",
+        "label": "成长路线",
+        "x": 620,
+        "y": 32
+      },
+      {
+        "at": 2708,
+        "t": 45.133,
+        "type": "input",
+        "label": "创业经营",
+        "x": 486,
+        "y": 193
+      },
+      {
+        "at": 2744,
+        "t": 45.733,
+        "type": "observed",
+        "name": "pc-2744-payroll",
+        "view": [
+          "成长路线",
+          null
+        ]
+      },
+      {
+        "at": 2760,
+        "t": 46,
+        "type": "encoded",
+        "name": "studio",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 420,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 140.889,
+        "sha256": "70258fbbf6f264442752673ec9b3f1297fe783b1e2a3991c4b348c525407f745"
+      },
+      {
+        "at": 2760,
+        "t": 46,
+        "type": "take",
+        "name": "future",
+        "start": 46,
+        "end": 56,
+        "capture": true
+      },
+      {
+        "at": 2786,
+        "t": 46.433,
+        "type": "input",
+        "label": "人生主页",
+        "x": 484,
+        "y": 32
+      },
+      {
+        "at": 2820,
+        "t": 47,
+        "type": "input",
+        "label": "快进",
+        "x": 518,
+        "y": 713
+      },
+      {
+        "at": 2861,
+        "t": 47.683,
+        "type": "input",
+        "label": "AI 托管",
+        "x": 837,
+        "y": 253
+      },
+      {
+        "at": 2888,
+        "t": 48.133,
+        "type": "select",
+        "value": "创业经营"
+      },
+      {
+        "at": 2917,
+        "t": 48.617,
+        "type": "input",
+        "label": "这一生",
+        "x": 880,
+        "y": 397
+      },
+      {
+        "at": 2938,
+        "t": 48.967,
+        "type": "observed",
+        "name": "pc-2938-autoplay",
+        "view": [
+          "时间快进",
+          null
+        ]
+      },
+      {
+        "at": 2963,
+        "t": 49.383,
+        "type": "input",
+        "label": "托管至结局",
+        "x": 720,
+        "y": 661
+      },
+      {
+        "at": 3008,
+        "t": 50.133,
+        "type": "input",
+        "label": "确认托管至人生结束",
+        "x": 739,
+        "y": 661
+      },
+      {
+        "at": 3026,
+        "t": 50.433,
+        "type": "autopilot",
+        "progress": "林远 · 28 岁"
+      },
+      {
+        "at": 3046,
+        "t": 50.767,
+        "type": "autopilot",
+        "progress": "林远 · 38 岁"
+      },
+      {
+        "at": 3066,
+        "t": 51.1,
+        "type": "autopilot",
+        "progress": "林远 · 48 岁"
+      },
+      {
+        "at": 3070,
+        "t": 51.167,
+        "type": "observed",
+        "name": "pc-3070-warp",
+        "view": [
+          "林远 · 50 岁",
+          "林远 · 50 岁"
+        ]
+      },
+      {
+        "at": 3086,
+        "t": 51.433,
+        "type": "autopilot",
+        "progress": "林远 · 58 岁"
+      },
+      {
+        "at": 3106,
+        "t": 51.767,
+        "type": "autopilot",
+        "progress": "林远 · 68 岁"
+      },
+      {
+        "at": 3126,
+        "t": 52.1,
+        "type": "autopilot",
+        "progress": "林远 · 78 岁"
+      },
+      {
+        "at": 3146,
+        "t": 52.433,
+        "type": "autopilot",
+        "progress": "林远 · 88 岁"
+      },
+      {
+        "at": 3152,
+        "t": 52.533,
+        "type": "result",
+        "flights": 72,
+        "age": "林远 · 90 岁 2 个月",
+        "title": "大器晚成",
+        "score": "970"
+      },
+      {
+        "at": 3277,
+        "t": 54.617,
+        "type": "observed",
+        "name": "pc-3277-score",
+        "view": [
+          "人生结算",
+          "大器晚成"
+        ]
+      },
+      {
+        "at": 3360,
+        "t": 56,
+        "type": "encoded",
+        "name": "future",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 600,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 156.751,
+        "sha256": "969b5b83dfa538a8cfb72acee8c8789f37791b938b1eb421c74817eae7362e4a"
+      },
+      {
+        "at": 3360,
+        "t": 56,
+        "type": "take",
+        "name": "memories",
+        "start": 56,
+        "end": 62,
+        "capture": true
+      },
+      {
+        "at": 3360,
+        "t": 56,
+        "type": "input",
+        "label": "回放",
+        "x": 530,
+        "y": 712
+      },
+      {
+        "at": 3407,
+        "t": 56.783,
+        "type": "input",
+        "label": "12×",
+        "x": 405,
+        "y": 653
+      },
+      {
+        "at": 3442,
+        "t": 57.367,
+        "type": "input",
+        "label": "播放人生",
+        "x": 541,
+        "y": 264
+      },
+      {
+        "at": 3497,
+        "t": 58.283,
+        "type": "observed",
+        "name": "pc-3497-young",
+        "view": [
+          "人生时间轴",
+          null
+        ]
+      },
+      {
+        "at": 3564,
+        "t": 59.4,
+        "type": "observed",
+        "name": "pc-3564-replay",
+        "view": [
+          "人生时间轴",
+          null
+        ]
+      },
+      {
+        "at": 3663,
+        "t": 61.05,
+        "type": "input",
+        "label": "关闭",
+        "x": 1132,
+        "y": 106
+      },
+      {
+        "at": 3720,
+        "t": 62,
+        "type": "encoded",
+        "name": "memories",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 360,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 113.395,
+        "sha256": "8b7ac893fa17f5880abed338d54931baf46fa2ddbf154c75e5d19b1e444fed1f"
+      },
+      {
+        "at": 3720,
+        "t": 62,
+        "type": "take",
+        "name": "rebirth",
+        "start": 62,
+        "end": 68,
+        "capture": true
+      },
+      {
+        "at": 3720,
+        "t": 62,
+        "type": "input",
+        "label": "出生抽卡",
+        "x": 167,
+        "y": 290
+      },
+      {
+        "at": 3781,
+        "t": 63.017,
+        "type": "observed",
+        "name": "pc-3781-deck",
+        "view": [
+          "出生抽卡",
+          null
+        ]
+      },
+      {
+        "at": 3827,
+        "t": 63.783,
+        "type": "input",
+        "label": "换一批",
+        "x": 346,
+        "y": 745
+      },
+      {
+        "at": 3886,
+        "t": 64.767,
+        "type": "observed",
+        "name": "pc-3886-redraw",
+        "view": [
+          "出生抽卡",
+          null
+        ]
+      },
+      {
+        "at": 3929,
+        "t": 65.483,
+        "type": "input",
+        "label": "选择出生档案 2",
+        "x": 720,
+        "y": 312
+      },
+      {
+        "at": 3980,
+        "t": 66.333,
+        "type": "observed",
+        "name": "pc-3980-inherited",
+        "view": [
+          "出生抽卡",
+          null
+        ]
+      },
+      {
+        "at": 4022,
+        "t": 67.033,
+        "type": "input",
+        "label": "从 0 岁开始",
+        "x": 1076,
+        "y": 745
+      },
+      {
+        "at": 4058,
+        "t": 67.633,
+        "type": "observed",
+        "name": "pc-4058-born",
+        "view": [
+          "主页",
+          "欢迎来到地球，赵小宇"
+        ]
+      },
+      {
+        "at": 4080,
+        "t": 68,
+        "type": "encoded",
+        "name": "rebirth",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 360,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 136.623,
+        "sha256": "45af7c5a120eef5f1421d9867c57bd01bf0cda5b94ee00740b2b2b1b3c905296"
+      },
+      {
+        "at": 4080,
+        "t": 68,
+        "type": "transfer",
+        "file": "local JSON",
+        "newborn": "赵小宇",
+        "perks": [
+          "time"
+        ]
+      },
+      {
+        "at": 4080,
+        "t": 68,
+        "type": "take",
+        "name": "desktop",
+        "start": 68,
+        "end": 76,
+        "capture": true
+      },
+      {
+        "at": 4124,
+        "t": 68.733,
+        "type": "observed",
+        "name": "pc-4124-split-PC",
+        "view": [
+          "主页",
+          "完整存档已导出"
+        ]
+      },
+      {
+        "at": 4169,
+        "t": 69.483,
+        "type": "input",
+        "label": "进入下月",
+        "x": 801,
+        "y": 713
+      },
+      {
+        "at": 4226,
+        "t": 70.433,
+        "type": "observed",
+        "name": "pc-4226-first",
+        "view": [
+          "婴儿奇遇",
+          "凌晨三点的发布会"
+        ]
+      },
+      {
+        "at": 4328,
+        "t": 72.133,
+        "type": "input",
+        "label": "再来一首",
+        "x": 720,
+        "y": 530
+      },
+      {
+        "at": 4373,
+        "t": 72.883,
+        "type": "observed",
+        "name": "pc-4373-choice-a",
+        "view": [
+          "主页",
+          "魅力 +3，精力 −8"
+        ]
+      },
+      {
+        "at": 4419,
+        "t": 73.65,
+        "type": "input",
+        "label": "服务器公告\nv2026.09 补丁·修复了部分打工人睡眠过多的恶性 Bug。",
+        "x": 773,
+        "y": 372
+      },
+      {
+        "at": 4466,
+        "t": 74.433,
+        "type": "observed",
+        "name": "pc-4466-patch",
+        "view": [
+          "地球服务器公告",
+          null
+        ]
+      },
+      {
+        "at": 4521,
+        "t": 75.35,
+        "type": "input",
+        "label": "关闭",
+        "x": 940,
+        "y": 283
+      },
+      {
+        "at": 4560,
+        "t": 76,
+        "type": "encoded",
+        "name": "desktop",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 480,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 177.642,
+        "sha256": "2b2dc1fa3b4af4f5f7759adb8f6b21e3ca6e4ed8e6eb7685f751efae8d683188"
+      },
+      {
+        "at": 4560,
+        "t": 76,
+        "type": "take",
+        "name": "closing",
+        "start": 76,
+        "end": 80,
+        "capture": true
+      },
+      {
+        "at": 4565,
+        "t": 76.083,
+        "type": "input",
+        "label": "全景模式",
+        "x": 1342,
+        "y": 315
+      },
+      {
+        "at": 4667,
+        "t": 77.783,
+        "type": "observed",
+        "name": "pc-4667-end",
+        "view": [
+          "全景模式",
+          null
+        ]
+      },
+      {
+        "at": 4800,
+        "t": 80,
+        "type": "encoded",
+        "name": "closing",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 240,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 103.251,
+        "sha256": "13ccf2d018f8b01251d5e147ae81ac74e1b354c253027a98fd24dd823c6e4c73"
+      }
+    ],
+    "cues": [
+      {
+        "at": 210,
+        "name": "good"
+      },
+      {
+        "at": 336,
+        "name": "plus"
+      },
+      {
+        "at": 387,
+        "name": "plus"
+      },
+      {
+        "at": 486,
+        "name": "advance"
+      },
+      {
+        "at": 486,
+        "name": "event"
+      },
+      {
+        "at": 663,
+        "name": "good"
+      },
+      {
+        "at": 747,
+        "name": "advance"
+      },
+      {
+        "at": 828,
+        "name": "advance"
+      },
+      {
+        "at": 828,
+        "name": "event"
+      },
+      {
+        "at": 996,
+        "name": "good"
+      },
+      {
+        "at": 1080,
+        "name": "page"
+      },
+      {
+        "at": 1143,
+        "name": "tap"
+      },
+      {
+        "at": 1186,
+        "name": "tap"
+      },
+      {
+        "at": 1221,
+        "name": "tap"
+      },
+      {
+        "at": 1314,
+        "name": "page"
+      },
+      {
+        "at": 1389,
+        "name": "page"
+      },
+      {
+        "at": 1467,
+        "name": "page"
+      },
+      {
+        "at": 1522,
+        "name": "tap"
+      },
+      {
+        "at": 1582,
+        "name": "page"
+      },
+      {
+        "at": 1651,
+        "name": "tap"
+      },
+      {
+        "at": 1740,
+        "name": "page"
+      },
+      {
+        "at": 1833,
+        "name": "tap"
+      },
+      {
+        "at": 1881,
+        "name": "tap"
+      },
+      {
+        "at": 2068,
+        "name": "tap"
+      },
+      {
+        "at": 2182,
+        "name": "page"
+      },
+      {
+        "at": 2258,
+        "name": "tap"
+      },
+      {
+        "at": 2340,
+        "name": "page"
+      },
+      {
+        "at": 2378,
+        "name": "page"
+      },
+      {
+        "at": 2474,
+        "name": "tap"
+      },
+      {
+        "at": 2545,
+        "name": "page"
+      },
+      {
+        "at": 2545,
+        "name": "tap"
+      },
+      {
+        "at": 2589,
+        "name": "page"
+      },
+      {
+        "at": 2636,
+        "name": "advance"
+      },
+      {
+        "at": 2681,
+        "name": "page"
+      },
+      {
+        "at": 2708,
+        "name": "page"
+      },
+      {
+        "at": 2786,
+        "name": "page"
+      },
+      {
+        "at": 2820,
+        "name": "tap"
+      },
+      {
+        "at": 2861,
+        "name": "page"
+      },
+      {
+        "at": 2917,
+        "name": "tap"
+      },
+      {
+        "at": 3008,
+        "name": "tap"
+      },
+      {
+        "at": 3008,
+        "name": "advance"
+      },
+      {
+        "at": 3151,
+        "name": "ending"
+      },
+      {
+        "at": 3360,
+        "name": "tap"
+      },
+      {
+        "at": 3407,
+        "name": "tap"
+      },
+      {
+        "at": 3442,
+        "name": "tap"
+      },
+      {
+        "at": 3720,
+        "name": "reveal"
+      },
+      {
+        "at": 3827,
+        "name": "reveal"
+      },
+      {
+        "at": 3929,
+        "name": "page"
+      },
+      {
+        "at": 4022,
+        "name": "magic"
+      },
+      {
+        "at": 4169,
+        "name": "advance"
+      },
+      {
+        "at": 4169,
+        "name": "event"
+      },
+      {
+        "at": 4328,
+        "name": "good"
+      },
+      {
+        "at": 4419,
+        "name": "tap"
+      },
+      {
+        "at": 4565,
+        "name": "tap"
+      }
+    ],
+    "events": [
+      {
+        "at": 210,
+        "type": "click",
+        "name": "返回人生"
+      },
+      {
+        "at": 336,
+        "type": "click",
+        "name": "增加兼职打工"
+      },
+      {
+        "at": 387,
+        "type": "click",
+        "name": "增加副业创作"
+      },
+      {
+        "at": 486,
+        "type": "click",
+        "name": "进入下月"
+      },
+      {
+        "at": 663,
+        "type": "click",
+        "name": "接受邀请"
+      },
+      {
+        "at": 747,
+        "type": "click",
+        "name": "进入下月"
+      },
+      {
+        "at": 828,
+        "type": "click",
+        "name": "进入下月"
+      },
+      {
+        "at": 996,
+        "type": "click",
+        "name": "负责团队运营"
+      },
+      {
+        "at": 1080,
+        "type": "click",
+        "name": "社交网络"
+      },
+      {
+        "at": 1143,
+        "type": "click",
+        "name": "查看周以宁"
+      },
+      {
+        "at": 1186,
+        "type": "click",
+        "name": "查看苏星遥"
+      },
+      {
+        "at": 1221,
+        "type": "click",
+        "name": "求内推"
+      },
+      {
+        "at": 1314,
+        "type": "click",
+        "name": "成长路线"
+      },
+      {
+        "at": 1389,
+        "type": "click",
+        "name": "学业路线"
+      },
+      {
+        "at": 1467,
+        "type": "click",
+        "name": "资格认证"
+      },
+      {
+        "at": 1522,
+        "type": "click",
+        "name": "参加考试"
+      },
+      {
+        "at": 1582,
+        "type": "click",
+        "name": "职业晋升"
+      },
+      {
+        "at": 1651,
+        "type": "click",
+        "name": "投递简历 · 测试助理"
+      },
+      {
+        "at": 1740,
+        "type": "click",
+        "name": "经济市场"
+      },
+      {
+        "at": 1833,
+        "type": "click",
+        "name": "住宅均价\n¥137.5万\n环比 +0.79%"
+      },
+      {
+        "at": 1881,
+        "type": "click",
+        "name": "10 年"
+      },
+      {
+        "at": 2068,
+        "type": "click",
+        "name": "基准利率\n2.57%\n环比 +1.09%"
+      },
+      {
+        "at": 2182,
+        "type": "click",
+        "name": "智能科技\n156.43\n+0.69%\n+6.8%\n525"
+      },
+      {
+        "at": 2258,
+        "type": "click",
+        "name": "确认买入"
+      },
+      {
+        "at": 2340,
+        "type": "click",
+        "name": "成长路线"
+      },
+      {
+        "at": 2378,
+        "type": "click",
+        "name": "创业经营"
+      },
+      {
+        "at": 2474,
+        "type": "click",
+        "name": "创办智能科技工作室"
+      },
+      {
+        "at": 2545,
+        "type": "click",
+        "name": "高薪留才"
+      },
+      {
+        "at": 2589,
+        "type": "click",
+        "name": "人生主页"
+      },
+      {
+        "at": 2636,
+        "type": "click",
+        "name": "进入下月"
+      },
+      {
+        "at": 2681,
+        "type": "click",
+        "name": "成长路线"
+      },
+      {
+        "at": 2708,
+        "type": "click",
+        "name": "创业经营"
+      },
+      {
+        "at": 2786,
+        "type": "click",
+        "name": "人生主页"
+      },
+      {
+        "at": 2820,
+        "type": "click",
+        "name": "快进"
+      },
+      {
+        "at": 2861,
+        "type": "click",
+        "name": "AI 托管"
+      },
+      {
+        "at": 2917,
+        "type": "click",
+        "name": "这一生"
+      },
+      {
+        "at": 2963,
+        "type": "click",
+        "name": "托管至结局"
+      },
+      {
+        "at": 3008,
+        "type": "click",
+        "name": "确认托管至人生结束"
+      },
+      {
+        "at": 3360,
+        "type": "click",
+        "name": "回放"
+      },
+      {
+        "at": 3407,
+        "type": "click",
+        "name": "12×"
+      },
+      {
+        "at": 3442,
+        "type": "click",
+        "name": "播放人生"
+      },
+      {
+        "at": 3663,
+        "type": "click",
+        "name": "关闭"
+      },
+      {
+        "at": 3720,
+        "type": "click",
+        "name": "出生抽卡"
+      },
+      {
+        "at": 3827,
+        "type": "click",
+        "name": "换一批"
+      },
+      {
+        "at": 3929,
+        "type": "click",
+        "name": "选择出生档案 2"
+      },
+      {
+        "at": 4022,
+        "type": "click",
+        "name": "从 0 岁开始"
+      },
+      {
+        "at": 4169,
+        "type": "click",
+        "name": "进入下月"
+      },
+      {
+        "at": 4328,
+        "type": "click",
+        "name": "再来一首"
+      },
+      {
+        "at": 4419,
+        "type": "click",
+        "name": "服务器公告\nv2026.09 补丁·修复了部分打工人睡眠过多的恶性 B"
+      },
+      {
+        "at": 4521,
+        "type": "click",
+        "name": "关闭"
+      },
+      {
+        "at": 4565,
+        "type": "click",
+        "name": "全景模式"
+      }
+    ],
+    "errors": [],
+    "clips": [
+      {
+        "name": "opening",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 1080,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 488.564,
+        "sha256": "107bbc0585888579370ab18766fad8089c02831e7c06efd999d00849cbbeff98"
+      },
+      {
+        "name": "career",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 660,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 191.374,
+        "sha256": "8c9863dd43272fdaebf658cb921c24be0a882be42ca6caac1f1274a34e7eb4e9"
+      },
+      {
+        "name": "markets",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 600,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 172.301,
+        "sha256": "a2723fd68e78b81b3258902c29791286a5a79602c576f415cbba63c31895232b"
+      },
+      {
+        "name": "studio",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 420,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 140.889,
+        "sha256": "70258fbbf6f264442752673ec9b3f1297fe783b1e2a3991c4b348c525407f745"
+      },
+      {
+        "name": "future",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 600,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 156.751,
+        "sha256": "969b5b83dfa538a8cfb72acee8c8789f37791b938b1eb421c74817eae7362e4a"
+      },
+      {
+        "name": "memories",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 360,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 113.395,
+        "sha256": "8b7ac893fa17f5880abed338d54931baf46fa2ddbf154c75e5d19b1e444fed1f"
+      },
+      {
+        "name": "rebirth",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 360,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 136.623,
+        "sha256": "45af7c5a120eef5f1421d9867c57bd01bf0cda5b94ee00740b2b2b1b3c905296"
+      },
+      {
+        "name": "desktop",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 480,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 177.642,
+        "sha256": "2b2dc1fa3b4af4f5f7759adb8f6b21e3ca6e4ed8e6eb7685f751efae8d683188"
+      },
+      {
+        "name": "closing",
+        "width": 1920,
+        "height": 1080,
+        "frameCount": 240,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 103.251,
+        "sha256": "13ccf2d018f8b01251d5e147ae81ac74e1b354c253027a98fd24dd823c6e4c73"
+      }
+    ],
+    "retake": {
+      "name": "opening",
+      "sameInputs": true,
+      "sameCues": true,
+      "frames": 1080,
+      "priorSha256": "938f056413ff8e6415c57d443e6dfae2304b80b48cf62462378ae8bc314196a7",
+      "sha256": "107bbc0585888579370ab18766fad8089c02831e7c06efd999d00849cbbeff98"
+    }
+  },
+  "phone": {
+    "engine": "159.0.8154.113",
+    "source": "http://127.0.0.1:4180/",
+    "assets": [
+      "/assets/index-80oPRwf5.js",
+      "/assets/index-BgF1Wy5m.css"
+    ],
+    "mobile": true,
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "trace": [
+      {
+        "at": 4080,
+        "t": 68,
+        "type": "take",
+        "name": "phone",
+        "start": 68,
+        "end": 76,
+        "capture": true
+      },
+      {
+        "at": 4080,
+        "t": 68,
+        "type": "frame size",
+        "pixels": [
+          780,
+          1688
+        ]
+      },
+      {
+        "at": 4122,
+        "t": 68.7,
+        "type": "observed",
+        "name": "phone-4122-split-mobile",
+        "view": [
+          "主页",
+          null
+        ]
+      },
+      {
+        "at": 4185,
+        "t": 69.75,
+        "type": "input",
+        "label": "进入下月",
+        "x": 253,
+        "y": 735
+      },
+      {
+        "at": 4247,
+        "t": 70.783,
+        "type": "observed",
+        "name": "phone-4247-event",
+        "view": [
+          "婴儿奇遇",
+          "凌晨三点的发布会"
+        ]
+      },
+      {
+        "at": 4345,
+        "t": 72.417,
+        "type": "swipe",
+        "delta": 171,
+        "selector": ".event-scene"
+      },
+      {
+        "at": 4381,
+        "t": 73.017,
+        "type": "observed",
+        "name": "phone-4381-choice-b",
+        "view": [
+          "主页",
+          "精力 +9，亲密度 +5 · 妈妈"
+        ]
+      },
+      {
+        "at": 4425,
+        "t": 73.75,
+        "type": "input",
+        "label": "出生抽卡",
+        "x": 77,
+        "y": 207
+      },
+      {
+        "at": 4487,
+        "t": 74.783,
+        "type": "observed",
+        "name": "phone-4487-touch-deck",
+        "view": [
+          "出生抽卡",
+          null
+        ]
+      },
+      {
+        "at": 4526,
+        "t": 75.433,
+        "type": "swipe",
+        "delta": -150,
+        "selector": ".deck"
+      },
+      {
+        "at": 4560,
+        "t": 76,
+        "type": "encoded",
+        "name": "phone",
+        "width": 780,
+        "height": 1688,
+        "frameCount": 480,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 177.783,
+        "sha256": "afc544ca7d3a8626c5563a73a1f13a41a6b67b2a0e129d10914dbb519b3d0145"
+      }
+    ],
+    "cues": [
+      {
+        "at": 4185,
+        "name": "advance"
+      },
+      {
+        "at": 4185,
+        "name": "event"
+      },
+      {
+        "at": 4344,
+        "name": "good"
+      },
+      {
+        "at": 4425,
+        "name": "reveal"
+      },
+      {
+        "at": 4525,
+        "name": "page"
+      }
+    ],
+    "events": [
+      {
+        "at": 4185,
+        "type": "click",
+        "name": "进入下月"
+      },
+      {
+        "at": 4425,
+        "type": "click",
+        "name": "出生抽卡"
+      }
+    ],
+    "errors": [],
+    "clips": [
+      {
+        "name": "phone",
+        "width": 780,
+        "height": 1688,
+        "frameCount": 480,
+        "averageFps": "60/1",
+        "codec": "h264",
+        "wallSeconds": 177.783,
+        "sha256": "afc544ca7d3a8626c5563a73a1f13a41a6b67b2a0e129d10914dbb519b3d0145"
+      }
+    ]
+  },
+  "sourceClips": [
+    {
+      "name": "opening",
+      "start": 0,
+      "end": 18,
+      "width": 1920,
+      "height": 1080,
+      "frames": 1080,
+      "sha256": "107bbc0585888579370ab18766fad8089c02831e7c06efd999d00849cbbeff98"
+    },
+    {
+      "name": "career",
+      "start": 18,
+      "end": 29,
+      "width": 1920,
+      "height": 1080,
+      "frames": 660,
+      "sha256": "8c9863dd43272fdaebf658cb921c24be0a882be42ca6caac1f1274a34e7eb4e9"
+    },
+    {
+      "name": "markets",
+      "start": 29,
+      "end": 39,
+      "width": 1920,
+      "height": 1080,
+      "frames": 600,
+      "sha256": "a2723fd68e78b81b3258902c29791286a5a79602c576f415cbba63c31895232b"
+    },
+    {
+      "name": "studio",
+      "start": 39,
+      "end": 46,
+      "width": 1920,
+      "height": 1080,
+      "frames": 420,
+      "sha256": "70258fbbf6f264442752673ec9b3f1297fe783b1e2a3991c4b348c525407f745"
+    },
+    {
+      "name": "future",
+      "start": 46,
+      "end": 56,
+      "width": 1920,
+      "height": 1080,
+      "frames": 600,
+      "sha256": "969b5b83dfa538a8cfb72acee8c8789f37791b938b1eb421c74817eae7362e4a"
+    },
+    {
+      "name": "memories",
+      "start": 56,
+      "end": 62,
+      "width": 1920,
+      "height": 1080,
+      "frames": 360,
+      "sha256": "8b7ac893fa17f5880abed338d54931baf46fa2ddbf154c75e5d19b1e444fed1f"
+    },
+    {
+      "name": "rebirth",
+      "start": 62,
+      "end": 68,
+      "width": 1920,
+      "height": 1080,
+      "frames": 360,
+      "sha256": "45af7c5a120eef5f1421d9867c57bd01bf0cda5b94ee00740b2b2b1b3c905296"
+    },
+    {
+      "name": "desktop",
+      "start": 68,
+      "end": 76,
+      "width": 1920,
+      "height": 1080,
+      "frames": 480,
+      "sha256": "2b2dc1fa3b4af4f5f7759adb8f6b21e3ca6e4ed8e6eb7685f751efae8d683188"
+    },
+    {
+      "name": "closing",
+      "start": 76,
+      "end": 80,
+      "width": 1920,
+      "height": 1080,
+      "frames": 240,
+      "sha256": "13ccf2d018f8b01251d5e147ae81ac74e1b354c253027a98fd24dd823c6e4c73"
+    },
+    {
+      "name": "phone",
+      "start": 68,
+      "end": 76,
+      "width": 780,
+      "height": 1688,
+      "frames": 480,
+      "sha256": "afc544ca7d3a8626c5563a73a1f13a41a6b67b2a0e129d10914dbb519b3d0145"
+    }
+  ],
+  "edit": {
+    "summary": [
+      {
+        "name": "opening",
+        "start": 0,
+        "end": 18,
+        "frames": 1080,
+        "width": 1920,
+        "height": 1080,
+        "rate": "60/1",
+        "codec": "h264"
+      },
+      {
+        "name": "career",
+        "start": 18,
+        "end": 29,
+        "frames": 660,
+        "width": 1920,
+        "height": 1080,
+        "rate": "60/1",
+        "codec": "h264"
+      },
+      {
+        "name": "markets",
+        "start": 29,
+        "end": 39,
+        "frames": 600,
+        "width": 1920,
+        "height": 1080,
+        "rate": "60/1",
+        "codec": "h264"
+      },
+      {
+        "name": "studio",
+        "start": 39,
+        "end": 46,
+        "frames": 420,
+        "width": 1920,
+        "height": 1080,
+        "rate": "60/1",
+        "codec": "h264"
+      },
+      {
+        "name": "future",
+        "start": 46,
+        "end": 56,
+        "frames": 600,
+        "width": 1920,
+        "height": 1080,
+        "rate": "60/1",
+        "codec": "h264"
+      },
+      {
+        "name": "memories",
+        "start": 56,
+        "end": 62,
+        "frames": 360,
+        "width": 1920,
+        "height": 1080,
+        "rate": "60/1",
+        "codec": "h264"
+      },
+      {
+        "name": "rebirth",
+        "start": 62,
+        "end": 68,
+        "frames": 360,
+        "width": 1920,
+        "height": 1080,
+        "rate": "60/1",
+        "codec": "h264"
+      },
+      {
+        "name": "desktop",
+        "start": 68,
+        "end": 76,
+        "frames": 480,
+        "width": 1920,
+        "height": 1080,
+        "rate": "60/1",
+        "codec": "h264"
+      },
+      {
+        "name": "closing",
+        "start": 76,
+        "end": 80,
+        "frames": 240,
+        "width": 1920,
+        "height": 1080,
+        "rate": "60/1",
+        "codec": "h264"
+      }
+    ],
+    "titleCards": [
+      {
+        "start": 0.32,
+        "end": 3.25,
+        "no": "",
+        "title": "地球 Online   /   实机演示",
+        "sub": "人生模拟  ·  多智能体社会沙盒",
+        "side": "intro",
+        "x": 138,
+        "y": 899,
+        "w": 518,
+        "h": 116
+      },
+      {
+        "start": 4,
+        "end": 7.94,
+        "no": "01",
+        "title": "每天能支配 12 小时",
+        "sub": "打工和创作，各加一个小时。",
+        "side": "left",
+        "x": 60,
+        "y": 888,
+        "w": 558,
+        "h": 128
+      },
+      {
+        "start": 8.45,
+        "end": 11.58,
+        "no": "02",
+        "title": "第一份创业邀请",
+        "sub": "两个工位。你的同事是一只猫。",
+        "side": "left",
+        "x": 60,
+        "y": 888,
+        "w": 558,
+        "h": 128
+      },
+      {
+        "start": 14,
+        "end": 17.66,
+        "no": "+2",
+        "title": "两个月后，猫拉来了投资",
+        "sub": "出售股份，还是留下来管团队？",
+        "side": "left",
+        "x": 60,
+        "y": 888,
+        "w": 558,
+        "h": 128
+      },
+      {
+        "start": 18.13,
+        "end": 21.79,
+        "no": "03",
+        "title": "向老朋友求内推",
+        "sub": "接下来四个月，面试更有把握。",
+        "side": "left",
+        "x": 60,
+        "y": 888,
+        "w": 558,
+        "h": 128
+      },
+      {
+        "start": 22.15,
+        "end": 28.64,
+        "no": "04",
+        "title": "从校园到第一份工作",
+        "sub": "考下分析师证书，再投出简历。",
+        "side": "right",
+        "x": 1302,
+        "y": 888,
+        "w": 558,
+        "h": 128
+      },
+      {
+        "start": 29.16,
+        "end": 34.38,
+        "no": "05",
+        "title": "3,072 位市民的选择",
+        "sub": "就业、消费和购房，一起改变市场。",
+        "side": "right",
+        "x": 1302,
+        "y": 888,
+        "w": 558,
+        "h": 128
+      },
+      {
+        "start": 34.68,
+        "end": 38.84,
+        "no": "06",
+        "title": "用 1,000 元买入科技基金",
+        "sub": "有人追涨，也有人趁机离场。",
+        "side": "left",
+        "x": 60,
+        "y": 888,
+        "w": 558,
+        "h": 128
+      },
+      {
+        "start": 39.72,
+        "end": 45.85,
+        "no": "07",
+        "title": "这回，我来发工资",
+        "sub": "创办工作室，雇用城里的待业者。",
+        "side": "right",
+        "x": 1302,
+        "y": 888,
+        "w": 558,
+        "h": 128
+      },
+      {
+        "start": 46.95,
+        "end": 50.08,
+        "no": "08",
+        "title": "把公司交给未来的我",
+        "sub": "九种策略，由 AI 逐月做决定。",
+        "side": "left",
+        "x": 60,
+        "y": 888,
+        "w": 558,
+        "h": 128
+      },
+      {
+        "start": 53.08,
+        "end": 55.91,
+        "no": "09",
+        "title": "90 岁，大器晚成",
+        "sub": "这一生，换来每天多一小时。",
+        "side": "gold",
+        "x": 60,
+        "y": 888,
+        "w": 558,
+        "h": 128
+      },
+      {
+        "start": 56.43,
+        "end": 61.06,
+        "no": "10",
+        "title": "倒带这一生",
+        "sub": "回看从前的选择",
+        "side": "narrow",
+        "x": 50,
+        "y": 849,
+        "w": 270,
+        "h": 166
+      },
+      {
+        "start": 62.28,
+        "end": 66.99,
+        "no": "11",
+        "title": "重抽出生牌",
+        "sub": "带上永久天赋",
+        "side": "narrow",
+        "x": 50,
+        "y": 849,
+        "w": 270,
+        "h": 166
+      },
+      {
+        "start": 68,
+        "end": 76,
+        "no": "12",
+        "title": "同一份存档，两种选择",
+        "sub": "电脑点选「再来一首」    /    手机右滑「宣布散会」",
+        "side": "split",
+        "x": 62,
+        "y": 48,
+        "w": 1272,
+        "h": 984
+      },
+      {
+        "start": 76.52,
+        "end": 79.84,
+        "no": "",
+        "title": "下一次，你会怎么活？",
+        "sub": "地球 Online   /   第 2 周目",
+        "side": "outro",
+        "x": 138,
+        "y": 899,
+        "w": 518,
+        "h": 116
+      }
+    ],
+    "audioGainDb": 0.53,
+    "quality": "14",
+    "preset": "fast",
+    "sha256": "6136757315dd3565568d718a4c6b6675afed86e848cfc56ed51a14d45a916523"
+  },
+  "mix": {
+    "sampleRate": 48000,
+    "channels": 2,
+    "duration": 80,
+    "bpm": 120,
+    "peakDb": -2.613612504618483,
+    "rmsDb": -20.33192074058203,
+    "effectsProportion": 0.07702742341244646,
+    "cuts": [
+      4,
+      8,
+      14,
+      18,
+      22,
+      29,
+      34,
+      39,
+      46,
+      50,
+      53,
+      56,
+      62,
+      68,
+      76
+    ],
+    "sounds": [
+      {
+        "side": "pc",
+        "at": 210,
+        "name": "good",
+        "sample": 168000
+      },
+      {
+        "side": "pc",
+        "at": 336,
+        "name": "plus",
+        "sample": 268800
+      },
+      {
+        "side": "pc",
+        "at": 387,
+        "name": "plus",
+        "sample": 309600
+      },
+      {
+        "side": "pc",
+        "at": 486,
+        "name": "advance",
+        "sample": 388800
+      },
+      {
+        "side": "pc",
+        "at": 486,
+        "name": "event",
+        "sample": 388800
+      },
+      {
+        "side": "pc",
+        "at": 663,
+        "name": "good",
+        "sample": 530400
+      },
+      {
+        "side": "pc",
+        "at": 747,
+        "name": "advance",
+        "sample": 597600
+      },
+      {
+        "side": "pc",
+        "at": 828,
+        "name": "advance",
+        "sample": 662400
+      },
+      {
+        "side": "pc",
+        "at": 828,
+        "name": "event",
+        "sample": 662400
+      },
+      {
+        "side": "pc",
+        "at": 996,
+        "name": "good",
+        "sample": 796800
+      },
+      {
+        "side": "pc",
+        "at": 1080,
+        "name": "page",
+        "sample": 864000
+      },
+      {
+        "side": "pc",
+        "at": 1143,
+        "name": "tap",
+        "sample": 914400
+      },
+      {
+        "side": "pc",
+        "at": 1186,
+        "name": "tap",
+        "sample": 948800
+      },
+      {
+        "side": "pc",
+        "at": 1221,
+        "name": "tap",
+        "sample": 976800
+      },
+      {
+        "side": "pc",
+        "at": 1314,
+        "name": "page",
+        "sample": 1051200
+      },
+      {
+        "side": "pc",
+        "at": 1389,
+        "name": "page",
+        "sample": 1111200
+      },
+      {
+        "side": "pc",
+        "at": 1467,
+        "name": "page",
+        "sample": 1173600
+      },
+      {
+        "side": "pc",
+        "at": 1522,
+        "name": "tap",
+        "sample": 1217600
+      },
+      {
+        "side": "pc",
+        "at": 1582,
+        "name": "page",
+        "sample": 1265600
+      },
+      {
+        "side": "pc",
+        "at": 1651,
+        "name": "tap",
+        "sample": 1320800
+      },
+      {
+        "side": "pc",
+        "at": 1740,
+        "name": "page",
+        "sample": 1392000
+      },
+      {
+        "side": "pc",
+        "at": 1833,
+        "name": "tap",
+        "sample": 1466400
+      },
+      {
+        "side": "pc",
+        "at": 1881,
+        "name": "tap",
+        "sample": 1504800
+      },
+      {
+        "side": "pc",
+        "at": 2068,
+        "name": "tap",
+        "sample": 1654400
+      },
+      {
+        "side": "pc",
+        "at": 2182,
+        "name": "page",
+        "sample": 1745600
+      },
+      {
+        "side": "pc",
+        "at": 2258,
+        "name": "tap",
+        "sample": 1806400
+      },
+      {
+        "side": "pc",
+        "at": 2340,
+        "name": "page",
+        "sample": 1872000
+      },
+      {
+        "side": "pc",
+        "at": 2378,
+        "name": "page",
+        "sample": 1902400
+      },
+      {
+        "side": "pc",
+        "at": 2474,
+        "name": "tap",
+        "sample": 1979200
+      },
+      {
+        "side": "pc",
+        "at": 2545,
+        "name": "page",
+        "sample": 2036000
+      },
+      {
+        "side": "pc",
+        "at": 2545,
+        "name": "tap",
+        "sample": 2036000
+      },
+      {
+        "side": "pc",
+        "at": 2589,
+        "name": "page",
+        "sample": 2071200
+      },
+      {
+        "side": "pc",
+        "at": 2636,
+        "name": "advance",
+        "sample": 2108800
+      },
+      {
+        "side": "pc",
+        "at": 2681,
+        "name": "page",
+        "sample": 2144800
+      },
+      {
+        "side": "pc",
+        "at": 2708,
+        "name": "page",
+        "sample": 2166400
+      },
+      {
+        "side": "pc",
+        "at": 2786,
+        "name": "page",
+        "sample": 2228800
+      },
+      {
+        "side": "pc",
+        "at": 2820,
+        "name": "tap",
+        "sample": 2256000
+      },
+      {
+        "side": "pc",
+        "at": 2861,
+        "name": "page",
+        "sample": 2288800
+      },
+      {
+        "side": "pc",
+        "at": 2917,
+        "name": "tap",
+        "sample": 2333600
+      },
+      {
+        "side": "pc",
+        "at": 3008,
+        "name": "tap",
+        "sample": 2406400
+      },
+      {
+        "side": "pc",
+        "at": 3008,
+        "name": "advance",
+        "sample": 2406400
+      },
+      {
+        "side": "pc",
+        "at": 3151,
+        "name": "ending",
+        "sample": 2520800
+      },
+      {
+        "side": "pc",
+        "at": 3360,
+        "name": "tap",
+        "sample": 2688000
+      },
+      {
+        "side": "pc",
+        "at": 3407,
+        "name": "tap",
+        "sample": 2725600
+      },
+      {
+        "side": "pc",
+        "at": 3442,
+        "name": "tap",
+        "sample": 2753600
+      },
+      {
+        "side": "pc",
+        "at": 3720,
+        "name": "reveal",
+        "sample": 2976000
+      },
+      {
+        "side": "pc",
+        "at": 3827,
+        "name": "reveal",
+        "sample": 3061600
+      },
+      {
+        "side": "pc",
+        "at": 3929,
+        "name": "page",
+        "sample": 3143200
+      },
+      {
+        "side": "pc",
+        "at": 4022,
+        "name": "magic",
+        "sample": 3217600
+      },
+      {
+        "side": "pc",
+        "at": 4169,
+        "name": "advance",
+        "sample": 3335200
+      },
+      {
+        "side": "pc",
+        "at": 4169,
+        "name": "event",
+        "sample": 3335200
+      },
+      {
+        "side": "phone",
+        "at": 4185,
+        "name": "advance",
+        "sample": 3348000
+      },
+      {
+        "side": "phone",
+        "at": 4185,
+        "name": "event",
+        "sample": 3348000
+      },
+      {
+        "side": "pc",
+        "at": 4328,
+        "name": "good",
+        "sample": 3462400
+      },
+      {
+        "side": "phone",
+        "at": 4344,
+        "name": "good",
+        "sample": 3475200
+      },
+      {
+        "side": "pc",
+        "at": 4419,
+        "name": "tap",
+        "sample": 3535200
+      },
+      {
+        "side": "phone",
+        "at": 4425,
+        "name": "reveal",
+        "sample": 3540000
+      },
+      {
+        "side": "phone",
+        "at": 4525,
+        "name": "page",
+        "sample": 3620000
+      },
+      {
+        "side": "pc",
+        "at": 4565,
+        "name": "tap",
+        "sample": 3652000
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "studio": {
+    "month": 220,
+    "player": "林远",
+    "employee": 1064,
+    "payroll": 4943.280313728665
+  },
+  "newborn": {
+    "month": 0,
+    "player": "赵小宇",
+    "inherited": "time"
+  },
+  "continued": {
+    "policy": "business",
+    "months": 862,
+    "ageMonths": 1082,
+    "ending": "大器晚成",
+    "score": 970,
+    "history": 340,
+    "milestones": 522,
+    "identical": true
+  },
+  "sha256": {
+    "examples/studio.json": "cd135a28130275412999ef827e89ba861215e7de9500f4a245a8ce0eb2d5d4d2",
+    "examples/newborn.json": "3e9a19e8a4e25bbc60cc388c80d6aff879ded844606514d0910fcead05eb98ca"
+  },
+  "checks": [
+    {
+      "key": "studio",
+      "engine": "chromium",
+      "version": "159.0.8154.113",
+      "action": "payroll and advance"
+    },
+    {
+      "key": "newborn",
+      "engine": "webkit",
+      "version": "26.5",
+      "action": "archive and first decision"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

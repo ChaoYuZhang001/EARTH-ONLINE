@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1525">
+  <title>地球 Online · 人生实验室</title>
+  <style>/* styles */</style>
+</head>
+<body>
+<header><div class="wrap bar">
+    <div class="brand"><!-- logo -->地球 <b>ONLINE</b><i></i> 人生实验室</div>
+    <a href="../EarthOnline.html" class="game">打开游戏 <span>↗</span></a>
+</div></header>
+<main class="wrap">
+  <div class="banner">
+    <div>
+      <div class="eyebrow"><span></span>本地模拟 · 500 个独立世界</div>
+      <h1>同一个开局，两种人生</h1>
+      <p>在第一个世界复现压测结果，在第二个世界改变生活策略。拖动时间轴，接手任意一个未结算的月份。</p>
+    </div>
+    <div class="roll"><button class="primary" id="random"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="currentColor"><rect x="1" y="1" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 4h3v3H4zm9 0h3v3h-3zm0 9h3v3h-3zm-9 0h3v3H4zm4.5-4.5h3v3h-3z"/></svg>随机换一局</button><button id="details">浏览样本</button></div>
+  </div>
+  <div id="overview" class="overview"></div>
+  <section class="pane compare">
+    <div class="config">
+       <label>样本 A<span id="seed"></span><select id="gameSelect"></select></label>
+       <label>从何时改变<select id="branchTime"></select></label>
+       <label>新策略 B<select id="alternate"></select></label>
+       <button id="run" class="primary">重跑对照</button>
+    </div>
+    <div id="birth" class="line small"></div>
+    <div id="loading"><div></div></div>
+    <div class="line results">
+      <div class="twins" id="twins"></div>
+      <div class="task"><span id="status" role="status">正在加载引擎</span><button class="minor" id="stop">停止</button></div>
+    </div>
+    <div class="line metrics">
+      <div id="categories" class="seg"><button data-cat="life" class="active">个人</button><button data-cat="city">宏观</button><button data-cat="industry">行业</button></div>
+      <div class="mselect"><select aria-label="行业" id="sector" hidden></select><select aria-label="指标" id="metric"></select></div>
+    </div>
+    <div id="plot" aria-label="两条人生路径的时间序列，点击图表定位月份">
+      <canvas id="curve"></canvas>
+      <p id="empty">正在逐月计算市民行为与个人收支…</p>
+    </div>
+    <div class="scrub">
+      <button id="earlier" aria-label="上个月">−</button>
+      <input type="range" min="0" value="216" max="360" id="at" aria-label="人生月份">
+      <button id="later" aria-label="下个月">＋</button>
+      <output id="month"></output>
+    </div>
+    <div class="readouts" id="readouts"></div>
+    <div class="hint" id="fileHint">选择「接手」即可生成该月的 JSON 存档。在游戏右上角打开「本地存档」，点击「导入」。建议先保存你正在玩的进度。</div>
+    <div id="feedback" role="status"></div>
+  </section>
+  <section class="pane" id="all">
+    <div class="line section-title"><div><h2>500 局实测明细</h2><p>按国别、家庭或策略筛选，点一行即可重放。</p></div><button class="minor" id="csv">导出筛选结果 CSV</button></div>
+    <div class="filters">
+      <select aria-label="出生国家" id="country"></select>
+      <select aria-label="家庭背景" id="family"></select>
+      <select aria-label="原始策略" id="policy"></select>
+      <select aria-label="原始结局" id="ending"></select>
+      <input type="search" id="find" placeholder="序号或种子" aria-label="搜索序号或种子">
+      <button id="reset">清空筛选</button>
+    </div>
+    <div class="line small"><span id="count"></span><label class="sort">排序<select id="sort"><option value="id">样本序号</option><option value="score">人生评分 ↓</option><option value="age">寿命 ↓</option><option value="cpi30">30 年 CPI ↓</option><option value="maxInf">通胀峰值 ↓</option><option value="crashes30">泡沫破裂次数 ↓</option></select></label></div>
+    <div class="table-wrap" tabindex="0"><table>
+      <thead><tr><th>样本 / 种子</th><th>出生背景</th><th>策略</th><th>结局</th><th>寿命</th><th>评分</th><th>30 年 CPI</th><th>通胀峰值</th><th>泡沫破裂</th></tr></thead>
+      <tbody id="table"></tbody>
+    </table></div>
+    <div class="pages"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+  </section>
+  <section class="pane">
+    <div class="line section-title"><div><h2>市场稳定性</h2><p>每名市民按月决策。下表展示全部样本的极值与测前设定的验收区间。</p></div><a class="small" href="stress-500.json" download>原始记录 ↓</a></div>
+    <div id="limits"></div>
+    <p class="hint">出生时 CPI 为 100。通胀按物价指数同比计算，首年用初始预期补足不足一年的历史。若人物提前离世，独立市场继续运转至第 360 个月。房价按当地初始房价与工资指数折算。泡沫破裂为前 30 年六个行业的累计触发次数。</p>
+  </section>
+  <section class="pane">
+    <div class="line section-title"><div><h2>市场会对什么做出反应？</h2><p>在 8 个地区各取 4 个市场，预运行十年，再复制出参与者和随机数完全相同的对照组。每次只改变一项输入。</p></div><a class="small" href="sensitivity.json" download>原始记录 ↓</a></div>
+    <div class="table-wrap" tabindex="0">
+      <table><thead><tr><th>对照实验</th><th>观察指标</th><th>首月平均变化</th><th>首月方向符合预期</th><th>半年后就业人数有差异</th></tr></thead>
+      <tbody id="experiments"></tbody></table>
+    </div>
+    <p class="hint">这些干预仅用于测试。首月变化以未干预组为基准。半年后的列统计实际就业人数不同的世界数，不预先规定方向。</p>
+  </section>
+  <section class="pane">
+    <div class="line section-title"><div><h2>结局可达性</h2><p>从出生逐月推进，验证 10 条结局路径。两条补充路线独立于 500 局统计。</p></div><a class="small" href="endings.json" download>路径记录 ↓</a></div>
+    <details><summary>展开结局与达成方式，含剧透</summary><div id="endings"></div></details>
+  </section>
+  <footer>所有数据来自本地模拟。国家、家庭、市场参数与策略只用于游戏，实测范围仅代表本次样本。</footer>
+</main>
+<script type="module">/* logic */</script>
+</body>
+</html>

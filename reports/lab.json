@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "Chrome desktop · offline replay verified two trajectories and matched the recorded ending, time, score, real wealth, 30-year CPI and all observations through month 216",
+    "Chrome desktop · time slider, sector and price filters, row search and pagination",
+    "CSV export contains exactly 500 observations plus a header",
+    "Exported branch uses the same engine, including every worker, every month and the RNG state",
+    "An early death still shows comparable CPI at month 360, but cannot export an invalid posthumous save",
+    "Imported via the standalone game UI, played one more manual month and matched the model again",
+    "WebKit touch · offline replay verified two trajectories and matched the recorded ending, time, score, real wealth, 30-year CPI and all observations through month 216",
+    "WebKit touch · time slider, sector and price filters, row search and pagination",
+    "WebKit · second seed and interactive ending guide"
+  ],
+  "errors": [],
+  "passed": true
+}

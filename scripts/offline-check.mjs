@@ -30,6 +30,11 @@ try{
    }))
  })
  report.assets=bytes
+ const prefix=new URL('./',source).pathname.slice(1)
+ for(const asset of bytes){
+   assert(asset.name.startsWith(prefix),'Cached asset outside application path: '+asset.name)
+   asset.name=asset.name.slice(prefix.length)
+ }
  const expected=readdirSync('dist',{recursive:true,withFileTypes:true}).filter(f=>f.isFile()&&f.name!=='sw.js').map(f=>relative(resolve('dist'),resolve(f.parentPath,f.name)).replaceAll('\\','/'))
  assert.deepEqual(bytes.map(v=>v.name).sort(),['',...expected].sort())
  for(const a of bytes){

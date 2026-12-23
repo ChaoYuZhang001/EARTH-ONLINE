@@ -1,5 +1,5 @@
 node_modules/
-dist/
+# The prebuilt, verified dist/ tree is also the source for GitHub Pages.
 .DS_Store
 *.local
 *.log

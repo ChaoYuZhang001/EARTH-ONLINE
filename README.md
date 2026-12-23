@@ -1,18 +1,20 @@
 # 地球 Online · Earth Online
 
+**[在线游玩](https://chaoyuzhang001.github.io/EARTH-ONLINE/)** · [观看 80 秒实机演示](https://chaoyuzhang001.github.io/EARTH-ONLINE/Start.html) · [打开人生实验室](https://chaoyuzhang001.github.io/EARTH-ONLINE/reports/validation.html)
+
 **一个月一回合，每天怎么过由你决定。** 你可以一边读大学一边打工，也可以接受只有两个工位的初创公司邀请。另一个工位坐着老板的猫。两个月后，记得看看它做了什么。
 
-[交付包首页](Start.html) · [直接玩](EarthOnline.html) · [80 秒实机演示](showcase.mp4) · [人生实验室](reports/validation.html) · [玩法与路线](docs/PLAY.md) · [模拟与测试](docs/SIMULATION.md) · [录制说明](docs/SHOWCASE.md)
+[下载完整项目](https://github.com/ChaoYuZhang001/EARTH-ONLINE/archive/refs/heads/main.zip) · [玩法与路线](docs/PLAY.md) · [模拟与测试](docs/SIMULATION.md) · [录制说明](docs/SHOWCASE.md)
 
 ## 开始游玩
 
-1. 在桌面浏览器打开 `EarthOnline.html`。单个文件已包含程序、字体、像素画生成器和模拟线程，打开后即可离线玩。
+1. 电脑和手机都可直接[在线开局](https://chaoyuzhang001.github.io/EARTH-ONLINE/)。也可下载项目，解压后在桌面浏览器打开 [EarthOnline.html](EarthOnline.html)。单个文件已包含程序、字体、像素画生成器和模拟线程，打开后即可离线玩。
 2. 首次进入是 2026 年 9 月的上海。林远刚满 18 岁，前 216 个月已由同一套模拟引擎生成。点「出生抽卡」可随时重抽，选「从 0 岁开始」就从婴儿期亲自做决定。
 3. 手机上优先用浏览器访问网页版本。若文件管理器只显示文件预览，请按下方方式启动网页服务。手机与桌面使用同一套规则。手机上的事件卡左滑选 A、右滑选 B，也可直接点选。
 4. 想先看一生可选「快进 → AI 托管 → 这一生」。长程托管支持中途接手，开始前会保留切换点。「人生档案」能回放已结算的人生。
 5. 声效默认开启。点右上角设置可打开合成音乐、减少动画、查看玩法指南。主页风景右下角的展开图标进入全景模式，再点眼睛可隐藏文字。
 
-[![桌面端实机画面](docs/gameplay.png)](showcase.mp4)
+[![桌面端实机画面](docs/gameplay.png)](https://chaoyuzhang001.github.io/EARTH-ONLINE/)
 
 [查看手机竖屏画面](docs/mobile.png)
 
@@ -42,6 +44,10 @@ HOST=0.0.0.0 PORT=4174 node scripts/serve.mjs
 ```
 
 这只会提供 `dist/` 中的静态文件。按 Ctrl+C 可关闭。离线网页缓存需要 HTTPS 或本机回环地址，普通局域网 HTTP 可直接玩。应用图标和安装清单随网页版本提供，安装入口取决于浏览器。
+
+### GitHub Pages 发布
+
+源码和经过验证的构建保存在 `main`，网站从 `gh-pages` 根目录发布。更新版本时先构建并验证，提交到 `main` 后推送。再运行 `pnpm pages:publish`，脚本从已推送的提交中提取网站文件，以普通快进推送更新发布分支。游戏位于项目根路径，影片和示例存档按需加载。部署完成后运行 `pnpm test:pages` 验证线上版本，结果保存在 `.test-artifacts/`，不覆盖随项目提供的报告。
 
 ## 存档与分支
 

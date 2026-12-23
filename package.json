@@ -22,6 +22,8 @@
     "movie:check": "node scripts/video/verify.mjs && node scripts/video/stills.mjs && pnpm test:player",
     "test:player": "node scripts/video/playback.mjs && node scripts/video/theater.mjs",
     "release:check": "node scripts/check-release.mjs",
+    "pages:publish": "node scripts/publish-pages.mjs",
+    "test:pages": "node scripts/check-pages.mjs",
     "bundle": "node scripts/pack.mjs",
     "serve": "node scripts/serve.mjs"
   },

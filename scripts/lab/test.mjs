@@ -6,8 +6,10 @@ import assert from 'node:assert/strict'
 import {decode} from '../../src/game/storage.ts'
 import {advance,create} from '../../src/game/life.ts'
 import {birth} from '../../src/game/content.ts'
-const home=pathToFileURL(resolve('EarthOnline.html')).href
-const href=pathToFileURL(resolve('reports/validation.html')).href
+const online=process.argv.includes('--pages')
+const home=online?process.env.URL:pathToFileURL(resolve('EarthOnline.html')).href
+if(online)assert.equal(home,'https://chaoyuzhang001.github.io/EARTH-ONLINE/')
+const href=online?new URL('reports/validation.html',home).href:pathToFileURL(resolve('reports/validation.html')).href
 const root='.test-artifacts/lab'
 mkdirSync(root,{recursive:true})
 const report={checks:[],errors:[],passed:false}
@@ -31,12 +33,14 @@ for(const phone of [false,true]){
   }
   p.on('pageerror',async e=>{report.errors.push(e.message);console.error(e);await p.evaluate(()=>{window.uiError=true}).catch(()=>{})})
   p.on('console',m=>{if(m.type()==='error')report.errors.push(m.text().slice(0,200))})
-  p.on('request',request=>{if(/^https?:/.test(request.url()))report.errors.push('Unexpected remote request')})
+  p.on('request',request=>{
+    if(/^https?:/.test(request.url())&&(!online||!request.url().startsWith(home)))report.errors.push('Unexpected remote request')
+  })
   await p.goto(href+'#1')
   await replay()
   assert.equal(await p.locator('#experiments tr').count(),5)
   await p.screenshot({path:root+'/'+(phone?'phone':'pc')+'.png',animations:'disabled',fullPage:true})
-  pass((phone?'WebKit touch':'Chrome desktop')+' · offline replay verified two trajectories and matched the recorded ending, time, score, real wealth, 30-year CPI and all observations through month 216')
+  pass((phone?'WebKit touch':'Chrome desktop')+' · '+(online?'Pages':'offline')+' replay verified two trajectories and matched the recorded ending, time, score, real wealth, 30-year CPI and all observations through month 216')
   await click('[data-cat=city]');await set('#metric','salaryRatio')
   await click('[data-cat=industry]');await set('#sector','4');await set('#metric','quote')
   await click('#curve')
@@ -100,7 +104,7 @@ for(const phone of [false,true]){
     advance(expected,1)
     for(let i=0;i<100&&(await read())[0]!==255;i++)await p.waitForTimeout(100)
     assert.deepEqual(await read(),toView(expected))
-    pass('Imported via the standalone game UI, played one more manual month and matched the model again')
+    pass('Imported via the '+(online?'Pages':'standalone')+' game UI, played one more manual month and matched the model again')
   }else{
     await set('#gameSelect','311')
     await replay()

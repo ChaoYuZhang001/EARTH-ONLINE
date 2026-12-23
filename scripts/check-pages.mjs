@@ -35,6 +35,7 @@ async function extras(mobile){
     const p=await browser.newPage({viewport:mobile?{width:390,height:844}:{width:1440,height:900},locale:'zh-CN',hasTouch:mobile,isMobile:mobile})
     p.setDefaultTimeout(90000)
     p.on('pageerror',err=>errors.push(err.message))
+    p.on('console',event=>{if(event.type()==='error')errors.push(event.location().url+' '+event.text().slice(0,200))})
     p.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url())})
     await p.goto(base+'Start.html',{waitUntil:'domcontentloaded'})
     await p.locator('.play').click()
@@ -47,6 +48,7 @@ async function extras(mobile){
     await p.screenshot({path:join(work,mobile?'film-mobile.png':'film-desktop.png'),fullPage:true})
     await p.locator('a[href="reports/validation.html"]').click()
     await p.waitForFunction(()=>document.querySelector('#gameSelect')?.options.length===500)
+    await p.locator('#status').filter({hasText:'已核对'}).waitFor()
     await p.screenshot({path:join(work,mobile?'lab-mobile.png':'lab-desktop.png')})
     await p.locator('a.game').click()
     await p.locator('.home .advance').waitFor()
@@ -72,6 +74,10 @@ try{
   report.offline=readReport('offline')
   assert(report.offline.passed)
   for(const mobile of [false,true])await extras(mobile)
+  cpSync('reports/stress-500.json',join(work,'reports/stress-500.json'))
+  run('lab/test.mjs','--pages')
+  report.lab=readReport('lab')
+  assert(report.lab.passed)
   report.passed=true
 }finally{
   report.finished=new Date().toISOString()

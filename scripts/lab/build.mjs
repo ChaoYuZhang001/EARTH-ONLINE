@@ -21,6 +21,7 @@ const output=(Array.isArray(result)?result:[result]).flatMap(bundle=>bundle.outp
 const worker=output.find(x=>x.type==='chunk'&&x.isEntry).code
 const encode=data=>JSON.stringify(data).replaceAll('<','\\u003c')
 const page=read('scripts/lab/lab.html')
+ .replace('{{icon}}',()=>readFileSync('public/earth.svg').toString('base64'))
  .replace('/* styles */',()=>read('scripts/lab/lab.css'))
  .replace('<!-- logo -->',()=>read('public/earth.svg'))
  .replace('/* logic */',()=>[`const snapshot=${encode(data)}`,`const source=${encode(worker)}`,read('scripts/lab/lab.js')].join(';\n'))
